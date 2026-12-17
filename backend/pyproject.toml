@@ -1,5 +1,5 @@
 [project]
-name = "project-recovery"
+name = "pm-copilot"
 version = "0.1.0"
 description = "Construction project recovery planning: schedule diagnosis, constrained recovery optimisation and reviewed scenarios"
 requires-python = ">=3.12,<3.13"
@@ -29,7 +29,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/recovery", "src/recovery_synth"]
+packages = ["src/pmcopilot", "src/pmcopilot_synth"]
 
 [tool.uv]
 # Newer google-re2 builds ship macOS 15+ wheels only; this release has macOS 13 arm64 wheels.
@@ -53,7 +53,7 @@ quote-style = "double"
 [tool.mypy]
 python_version = "3.12"
 mypy_path = "src"
-packages = ["recovery", "recovery_synth"]
+packages = ["pmcopilot", "pmcopilot_synth"]
 ignore_missing_imports = true
 warn_unused_ignores = false
 check_untyped_defs = true

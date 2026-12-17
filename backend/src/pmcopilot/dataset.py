@@ -18,8 +18,8 @@ from typing import Any
 
 import networkx as nx
 
-from recovery.calendar import CalendarSpec, parse_weekdays
-from recovery.domain import (
+from pmcopilot.calendar import CalendarSpec, parse_weekdays
+from pmcopilot.domain import (
     Activity,
     Allocation,
     ApprovedChange,

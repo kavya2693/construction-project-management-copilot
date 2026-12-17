@@ -11,10 +11,10 @@ from dataclasses import dataclass, field
 from datetime import date, timedelta
 from typing import Any
 
-from recovery.calendar import CalendarSpec
-from recovery.domain import ProjectData
-from recovery.inputs import NORMAL, Overrides
-from recovery.optimizer import Plan
+from pmcopilot.calendar import CalendarSpec
+from pmcopilot.domain import ProjectData
+from pmcopilot.inputs import NORMAL, Overrides
+from pmcopilot.optimizer import Plan
 
 
 @dataclass

@@ -2,7 +2,7 @@ from datetime import date
 
 import pytest
 
-from recovery.calendar import CalendarSpec, WorkCalendar, parse_weekdays
+from pmcopilot.calendar import CalendarSpec, WorkCalendar, parse_weekdays
 
 MON = date(2027, 1, 4)
 

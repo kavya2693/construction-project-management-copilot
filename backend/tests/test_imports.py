@@ -7,7 +7,7 @@ from collections.abc import Callable
 
 import pytest
 
-from recovery.dataset import fingerprint, load_tables
+from pmcopilot.dataset import fingerprint, load_tables
 
 Tables = dict[str, list[dict[str, str]]]
 

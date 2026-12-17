@@ -22,7 +22,7 @@ def upgrade() -> None:
         return
     op.execute(
         """
-        CREATE OR REPLACE FUNCTION recovery_forbid_change() RETURNS trigger AS $$
+        CREATE OR REPLACE FUNCTION copilot_forbid_change() RETURNS trigger AS $$
         BEGIN
             RAISE EXCEPTION 'table % is append-only', TG_TABLE_NAME;
         END;
@@ -30,7 +30,7 @@ def upgrade() -> None:
         """
     )
     for t in TABLES:
-        op.execute(f"CREATE TRIGGER {t}_append_only BEFORE UPDATE OR DELETE ON {t} FOR EACH ROW EXECUTE FUNCTION recovery_forbid_change();")
+        op.execute(f"CREATE TRIGGER {t}_append_only BEFORE UPDATE OR DELETE ON {t} FOR EACH ROW EXECUTE FUNCTION copilot_forbid_change();")
 
 
 def downgrade() -> None:
@@ -38,4 +38,4 @@ def downgrade() -> None:
         return
     for t in TABLES:
         op.execute(f"DROP TRIGGER IF EXISTS {t}_append_only ON {t};")
-    op.execute("DROP FUNCTION IF EXISTS recovery_forbid_change();")
+    op.execute("DROP FUNCTION IF EXISTS copilot_forbid_change();")

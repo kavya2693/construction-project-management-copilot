@@ -11,10 +11,10 @@ from pathlib import Path
 
 from sqlalchemy import select
 
-from recovery.dataset import SCHEMA, read_csv_folder
-from recovery.db import Principal, init_engine, session_scope
-from recovery.ledger import CostLedger
-from recovery.settings import REPO_ROOT, get_settings
+from pmcopilot.dataset import SCHEMA, read_csv_folder
+from pmcopilot.db import Principal, init_engine, session_scope
+from pmcopilot.ledger import CostLedger
+from pmcopilot.settings import REPO_ROOT, get_settings
 
 HELD_OUT = {"PRJ-TWN-05"}
 
@@ -39,7 +39,7 @@ def migrate(url: str | None = None) -> None:
 
 
 def seed(data_dir: Path, include_held_out: bool = False) -> list[dict[str, object]]:
-    from recovery.service import Actor, import_batch, token_hash
+    from pmcopilot.service import Actor, import_batch, token_hash
 
     with session_scope() as s:
         for pid, name, role, projects, token in DEMO_PRINCIPALS:
@@ -84,7 +84,7 @@ def templates(out_dir: Path) -> None:
     wb.save(out_dir / "import_template.xlsx")
     (out_dir / "import_template_csv.zip").write_bytes(buf.getvalue())
     lines = ["# Data dictionary", "", "Generated from the import schema. Required columns must be present and non-empty.", ""]
-    from recovery import calendar
+    from pmcopilot import calendar
 
     lines += ["## Time convention", "", (calendar.__doc__ or "").strip(), ""]
     for table, cols in SCHEMA.items():

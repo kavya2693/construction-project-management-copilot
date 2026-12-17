@@ -9,4 +9,4 @@ COPY config config
 COPY data/generated data/generated
 RUN cd backend && uv sync --frozen --no-dev
 EXPOSE 8102
-CMD ["sh", "-c", "cd backend && uv run --no-sync python -m recovery.cli migrate && uv run --no-sync python -m recovery.cli seed && uv run --no-sync uvicorn recovery.api:app --host 0.0.0.0 --port 8102"]
+CMD ["sh", "-c", "cd backend && uv run --no-sync python -m pmcopilot.cli migrate && uv run --no-sync python -m pmcopilot.cli seed && uv run --no-sync uvicorn pmcopilot.api:app --host 0.0.0.0 --port 8102"]

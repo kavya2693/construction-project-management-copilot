@@ -11,10 +11,10 @@ from typing import Any
 
 from sqlalchemy import select
 
-from recovery.db import AgentEvent, Investigation, SolverRun, session_scope, utcnow
-from recovery.gateway import Gateway, GatewayError, Limits, RunBudget
-from recovery.ledger import LedgerError
-from recovery.service import (
+from pmcopilot.db import AgentEvent, Investigation, SolverRun, session_scope, utcnow
+from pmcopilot.gateway import Gateway, GatewayError, Limits, RunBudget
+from pmcopilot.ledger import LedgerError
+from pmcopilot.service import (
     ASSUMPTIONS,
     Actor,
     ServiceError,
@@ -23,8 +23,8 @@ from recovery.service import (
     project_data,
     record_event,
 )
-from recovery.settings import get_settings
-from recovery.tools import ToolContext
+from pmcopilot.settings import get_settings
+from pmcopilot.tools import ToolContext
 
 _pool = ThreadPoolExecutor(max_workers=1, thread_name_prefix="investigation")
 _live_lock = threading.Lock()
@@ -115,8 +115,8 @@ def start(actor: Actor, pid: str, question: str, mode: str, authorise_paid: bool
 
 
 def _run(inv_id: str, pid: str, revision: int, fp: str, data: Any, question: str, mode: str, limits: Limits, principal: str) -> None:
-    from recovery import mock_policy
-    from recovery.agents import run_investigation
+    from pmcopilot import mock_policy
+    from pmcopilot.agents import run_investigation
 
     settings = get_settings()
     with session_scope() as s:

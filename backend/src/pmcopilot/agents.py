@@ -13,7 +13,7 @@ import os
 os.environ["OTEL_SDK_DISABLED"] = "true"
 os.environ["CREWAI_DISABLE_TELEMETRY"] = "true"
 os.environ["CREWAI_TRACING_ENABLED"] = "false"
-os.environ.setdefault("CREWAI_STORAGE_DIR", "project-recovery")
+os.environ.setdefault("CREWAI_STORAGE_DIR", "pm-copilot")
 
 import json
 import re
@@ -27,8 +27,8 @@ from crewai.llms.base_llm import BaseLLM
 from crewai.tools import BaseTool
 from pydantic import BaseModel, ConfigDict, Field, PrivateAttr, ValidationError
 
-from recovery.gateway import Gateway, GatewayError, LimitReached, ModelReply, RunBudget, estimate_tokens
-from recovery.tools import TOOLS, ToolContext, ToolError, run_tool, strict_schema
+from pmcopilot.gateway import Gateway, GatewayError, LimitReached, ModelReply, RunBudget, estimate_tokens
+from pmcopilot.tools import TOOLS, ToolContext, ToolError, run_tool, strict_schema
 
 COORDINATOR = "coordinator"
 SPECIALISTS: dict[str, dict[str, Any]] = {

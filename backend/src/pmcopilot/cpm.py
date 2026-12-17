@@ -6,7 +6,7 @@ from dataclasses import dataclass, field
 
 import networkx as nx
 
-from recovery.inputs import (
+from pmcopilot.inputs import (
     COMPLETED,
     IN_PROGRESS,
     NORMAL,

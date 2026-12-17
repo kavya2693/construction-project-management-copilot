@@ -13,11 +13,11 @@ from typing import Annotated, Any
 from fastapi import APIRouter, Depends, Header, HTTPException
 from pydantic import BaseModel, ConfigDict, Field
 
-from recovery import service
-from recovery.domain import aed_to_fils
-from recovery.inputs import Overrides
-from recovery.scenarios import ScenarioRequest
-from recovery.service import Actor, ServiceError
+from pmcopilot import service
+from pmcopilot.domain import aed_to_fils
+from pmcopilot.inputs import Overrides
+from pmcopilot.scenarios import ScenarioRequest
+from pmcopilot.service import Actor, ServiceError
 
 router = APIRouter(prefix="/connector/v1", tags=["connector"])
 
@@ -100,7 +100,7 @@ def submit(pid: str, body: SubmitIn, a: Caller, idempotency_key: Annotated[str |
         raise ServiceError(422, "Idempotency-Key header required")
     from sqlalchemy import select
 
-    from recovery.db import Review, session_scope
+    from pmcopilot.db import Review, session_scope
 
     with session_scope() as s:
         prior = s.scalar(select(Review).where(Review.idempotency_key == idempotency_key))
@@ -114,7 +114,7 @@ def submit(pid: str, body: SubmitIn, a: Caller, idempotency_key: Annotated[str |
 
 @router.get("/reviews/{review_id}", operation_id="GetReviewStatus")
 def review_status(review_id: str, a: Caller) -> dict[str, Any]:
-    from recovery.db import Review, session_scope
+    from pmcopilot.db import Review, session_scope
 
     with session_scope() as s:
         r = s.get(Review, review_id)

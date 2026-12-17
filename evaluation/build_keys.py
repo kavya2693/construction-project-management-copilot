@@ -21,10 +21,10 @@ sys.path[:0] = [str(ROOT / "backend" / "src"), str(ROOT)]
 from evaluation.cases import CASES, Case  # noqa: E402
 from evaluation.datasets import ground_truth, load  # noqa: E402
 from evaluation.tiny import INSTANCES, answers  # noqa: E402
-from recovery.domain import aed_to_fils  # noqa: E402
-from recovery.inputs import Overrides, build_inputs  # noqa: E402
-from recovery.optimizer import Objective, SolveRequest, SolveStatus, solve  # noqa: E402
-from recovery.validator import validate_plan  # noqa: E402
+from pmcopilot.domain import aed_to_fils  # noqa: E402
+from pmcopilot.inputs import Overrides, build_inputs  # noqa: E402
+from pmcopilot.optimizer import Objective, SolveRequest, SolveStatus, solve  # noqa: E402
+from pmcopilot.validator import validate_plan  # noqa: E402
 
 KEYS = Path(__file__).resolve().parent / "answer_keys" / "keys.json"
 TINY = {t.name: t for t in INSTANCES}

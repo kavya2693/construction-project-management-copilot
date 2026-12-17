@@ -16,8 +16,8 @@ from typing import Any
 import networkx as nx
 from ortools.sat.python import cp_model
 
-from recovery.cpm import ScheduleError, active_links, build_graph
-from recovery.inputs import COMPLETED, IN_PROGRESS, NORMAL, ScheduleInputs
+from pmcopilot.cpm import ScheduleError, active_links, build_graph
+from pmcopilot.inputs import COMPLETED, IN_PROGRESS, NORMAL, ScheduleInputs
 
 SOLVER_VERSION = "ortools-cpsat"
 
@@ -484,7 +484,7 @@ def start_bounds(inputs: ScheduleInputs, relax: frozenset[str], horizon: int) ->
 def solve(inputs: ScheduleInputs, req: SolveRequest, hint: dict[str, int] | None = None, hint_plan: Plan | None = None) -> SolveResult:
     if req.objective == Objective.UNCHANGED and hint is None:
         try:
-            from recovery.cpm import run_cpm
+            from pmcopilot.cpm import run_cpm
 
             cpm = run_cpm(inputs, ignore_releases="materials" in req.relax)
             hint = {a: t.early_start for a, t in cpm.times.items()}

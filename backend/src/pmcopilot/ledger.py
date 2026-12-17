@@ -72,7 +72,7 @@ class CostLedger:
     @contextmanager
     def _conn(self, create: bool = False):  # type: ignore[no-untyped-def]
         if not create and not self.path.exists():
-            raise LedgerError("cost ledger not initialised; run `python -m recovery.cli ledger-init` deliberately")
+            raise LedgerError("cost ledger not initialised; run `python -m pmcopilot.cli ledger-init` deliberately")
         self.path.parent.mkdir(parents=True, exist_ok=True)
         conn = sqlite3.connect(self.path, timeout=30, isolation_level=None)
         try:

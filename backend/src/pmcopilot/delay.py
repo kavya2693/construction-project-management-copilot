@@ -17,10 +17,10 @@ from typing import Any
 
 import networkx as nx
 
-from recovery.calendar import WorkCalendar
-from recovery.cpm import run_cpm
-from recovery.domain import ProjectData
-from recovery.inputs import ScheduleInputs, build_calendars, build_inputs
+from pmcopilot.calendar import WorkCalendar
+from pmcopilot.cpm import run_cpm
+from pmcopilot.domain import ProjectData
+from pmcopilot.inputs import ScheduleInputs, build_calendars, build_inputs
 
 
 @dataclass

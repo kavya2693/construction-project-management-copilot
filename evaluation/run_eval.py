@@ -28,10 +28,10 @@ sys.path[:0] = [str(ROOT / "backend" / "src"), str(ROOT)]
 from evaluation.cases import CASES, Case  # noqa: E402
 from evaluation.datasets import load, raw_tables  # noqa: E402
 from evaluation.tiny import INSTANCES, tables  # noqa: E402
-from recovery.dataset import load_tables  # noqa: E402
-from recovery.inputs import build_inputs  # noqa: E402
-from recovery.optimizer import Objective, SolveRequest, solve  # noqa: E402
-from recovery.tools import ToolContext, run_tool  # noqa: E402
+from pmcopilot.dataset import load_tables  # noqa: E402
+from pmcopilot.inputs import build_inputs  # noqa: E402
+from pmcopilot.optimizer import Objective, SolveRequest, solve  # noqa: E402
+from pmcopilot.tools import ToolContext, run_tool  # noqa: E402
 
 KEYS = json.loads((Path(__file__).resolve().parent / "answer_keys" / "keys.json").read_text())["keys"]
 REPORTS = ROOT / "reports" / "evaluation"
@@ -106,7 +106,7 @@ def engine(c: Case, key: dict[str, Any]) -> dict[str, bool]:
         if res.data is None:
             return {"imported": False}
         inputs = build_inputs(res.data)
-        from recovery.cpm import run_cpm
+        from pmcopilot.cpm import run_cpm
 
         prec = run_cpm(inputs).finish_index
         r = solve(inputs, SolveRequest(Objective.UNCHANGED, time_limit_s=30))
@@ -163,7 +163,7 @@ def optimise(c: Case) -> dict[str, Any]:
 
 
 def overbooking_rejected(pid: str) -> bool:
-    from recovery.validator import validate_plan
+    from pmcopilot.validator import validate_plan
 
     data = ctx_for(pid).data
     inputs = build_inputs(data)
@@ -194,8 +194,8 @@ def mutate(pid: str, kind: str) -> dict[str, list[dict[str, str]]]:
 
 
 def governance_stale(pid: str) -> dict[str, bool]:
-    from recovery import db, service
-    from recovery.scenarios import ScenarioRequest, analyse
+    from pmcopilot import db, service
+    from pmcopilot.scenarios import ScenarioRequest, analyse
 
     tmp = tempfile.mkdtemp()
     db.init_engine(f"sqlite:///{tmp}/gov.db")
@@ -232,8 +232,8 @@ def governance_stale(pid: str) -> dict[str, bool]:
 
 
 def repeated_request() -> dict[str, bool]:
-    from recovery.gateway import Gateway, LimitReached, Limits, ModelReply, RunBudget
-    from recovery.settings import Settings
+    from pmcopilot.gateway import Gateway, LimitReached, Limits, ModelReply, RunBudget
+    from pmcopilot.settings import Settings
 
     gw = Gateway(Settings(_env_file=None), "mock", lambda m, t, a: ModelReply("{}", [], {}, "mock"))  # type: ignore[call-arg]
     b = RunBudget(Limits(5, 5, 12000, 2000, 30))
@@ -258,10 +258,10 @@ def no_action(c: Case, key: dict[str, Any]) -> dict[str, bool]:
 
 
 def agent(c: Case, key: dict[str, Any], mode: str, usage_sink: list[dict[str, Any]], max_usd: float | None = None) -> dict[str, bool]:
-    from recovery import mock_policy
-    from recovery.agents import run_investigation
-    from recovery.gateway import Gateway, Limits, RunBudget
-    from recovery.settings import get_settings
+    from pmcopilot import mock_policy
+    from pmcopilot.agents import run_investigation
+    from pmcopilot.gateway import Gateway, Limits, RunBudget
+    from pmcopilot.settings import get_settings
 
     settings = get_settings()
     ctx = ctx_for(c.project_id)
@@ -465,8 +465,8 @@ def report(kind: str, results: list[dict[str, Any]], systems: list[str], usage: 
 
 def live_room(max_usd: float, pilot_cap: float, usage: list[dict[str, Any]]) -> float | None:
     """Room for the next case: the tighter of this invocation's limit and the ledger-wide pilot cap."""
-    from recovery.ledger import CostLedger
-    from recovery.settings import get_settings
+    from pmcopilot.ledger import CostLedger
+    from pmcopilot.settings import get_settings
 
     s = get_settings()
     t = CostLedger(s.ledger_path, s.effective_budget_usd()).totals()
@@ -478,10 +478,10 @@ def live_room(max_usd: float, pilot_cap: float, usage: list[dict[str, Any]]) -> 
 
 
 def dry_run(cases: list[Case]) -> None:
-    from recovery.gateway import estimate_tokens
-    from recovery.ledger import load_pricing, micro_usd
-    from recovery.settings import get_settings
-    from recovery.tools import TOOLS, strict_schema
+    from pmcopilot.gateway import estimate_tokens
+    from pmcopilot.ledger import load_pricing, micro_usd
+    from pmcopilot.settings import get_settings
+    from pmcopilot.tools import TOOLS, strict_schema
 
     s = get_settings()
     price = load_pricing(s.pricing_path, s.openai_model, s.pricing_max_age_days)
@@ -524,10 +524,10 @@ def main() -> int:
     results: list[dict[str, Any]] = []
     usage: list[dict[str, Any]] = []
     if a.suite == "offline":
-        os.environ["RECOVERY_IGNORE_DOTENV"] = "1"
+        os.environ["COPILOT_IGNORE_DOTENV"] = "1"
         systems = ["engine", "no_action"]
     elif a.suite == "mock":
-        os.environ["RECOVERY_IGNORE_DOTENV"] = "1"
+        os.environ["COPILOT_IGNORE_DOTENV"] = "1"
         systems = ["agent_mock"]
     else:
         systems = ["agent_live"]

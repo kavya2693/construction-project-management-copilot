@@ -36,7 +36,7 @@ class Settings(BaseSettings):
     azure_openai_deployment: str = ""
     azure_openai_api_key: SecretStr = SecretStr("")
 
-    database_url: str = "postgresql+psycopg://recovery:recovery@127.0.0.1:5434/recovery"
+    database_url: str = "postgresql+psycopg://copilot:copilot@127.0.0.1:5434/copilot"
     ledger_path: Path = REPO_ROOT / "var" / "ledger" / "llm_cost_ledger.sqlite3"
     pricing_path: Path = REPO_ROOT / "config" / "model_pricing.json"
     pricing_max_age_days: int = 45
@@ -93,7 +93,7 @@ class Settings(BaseSettings):
 
 @lru_cache
 def get_settings() -> Settings:
-    # tests and CI set RECOVERY_IGNORE_DOTENV=1 so a developer's local .env is never read
-    if os.environ.get("RECOVERY_IGNORE_DOTENV") == "1":
+    # tests and CI set COPILOT_IGNORE_DOTENV=1 so a developer's local .env is never read
+    if os.environ.get("COPILOT_IGNORE_DOTENV") == "1":
         return Settings(_env_file=None)  # type: ignore[call-arg]
     return Settings()

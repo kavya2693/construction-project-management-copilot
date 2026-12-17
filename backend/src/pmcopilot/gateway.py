@@ -16,8 +16,8 @@ from collections.abc import Callable
 from dataclasses import dataclass, field
 from typing import Any
 
-from recovery.ledger import CostLedger, LedgerError, ModelPrice, load_pricing, micro_usd
-from recovery.settings import Settings
+from pmcopilot.ledger import CostLedger, LedgerError, ModelPrice, load_pricing, micro_usd
+from pmcopilot.settings import Settings
 
 
 class GatewayError(RuntimeError):

@@ -5,8 +5,8 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from datetime import timedelta
 
-from recovery.calendar import CalendarSpec, WorkCalendar
-from recovery.domain import Activity, Delivery, ProjectData
+from pmcopilot.calendar import CalendarSpec, WorkCalendar
+from pmcopilot.domain import Activity, Delivery, ProjectData
 
 NORMAL = "NORMAL"
 COMPLETED = "completed"

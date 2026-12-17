@@ -16,9 +16,9 @@ from typing import Any
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from recovery.cpm import ScheduleError, run_cpm
-from recovery.dataset import ImportResult, Rows, load_tables
-from recovery.db import (
+from pmcopilot.cpm import ScheduleError, run_cpm
+from pmcopilot.dataset import ImportResult, Rows, load_tables
+from pmcopilot.db import (
     AgentEvent,
     AuditLog,
     DatasetRevision,
@@ -36,11 +36,11 @@ from recovery.db import (
     session_scope,
     utcnow,
 )
-from recovery.delay import analyse_delays
-from recovery.domain import ProjectData, fils_to_aed
-from recovery.inputs import Overrides, build_inputs
-from recovery.scenarios import ScenarioRequest, analyse, scenario_hash
-from recovery.settings import Settings, get_settings
+from pmcopilot.delay import analyse_delays
+from pmcopilot.domain import ProjectData, fils_to_aed
+from pmcopilot.inputs import Overrides, build_inputs
+from pmcopilot.scenarios import ScenarioRequest, analyse, scenario_hash
+from pmcopilot.settings import Settings, get_settings
 
 POLICY_VERSION = "policy-2026-12"
 ROLE_PERMS = {
@@ -921,7 +921,7 @@ def approval_callback(body: bytes, timestamp: str, signature: str) -> dict[str, 
 
 def ledger_guard(settings: Settings) -> dict[str, Any]:
     """Refuse live calls if the external ledger was replaced or rolled back."""
-    from recovery.ledger import CostLedger, LedgerError
+    from pmcopilot.ledger import CostLedger, LedgerError
 
     led = CostLedger(settings.ledger_path, settings.effective_budget_usd())
     lid = led.ledger_id()

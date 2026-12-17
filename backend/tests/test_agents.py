@@ -10,12 +10,12 @@ import pytest
 from evaluation.tiny import INSTANCES, tables
 
 from conftest import SOLVER_S
-from recovery import mock_policy
-from recovery.agents import SPECIALISTS, check_finding, run_investigation
-from recovery.dataset import load_tables
-from recovery.gateway import Gateway, Limits, RunBudget
-from recovery.settings import Settings
-from recovery.tools import TOOLS, ToolContext, ToolError, run_tool, strict_schema
+from pmcopilot import mock_policy
+from pmcopilot.agents import SPECIALISTS, check_finding, run_investigation
+from pmcopilot.dataset import load_tables
+from pmcopilot.gateway import Gateway, Limits, RunBudget
+from pmcopilot.settings import Settings
+from pmcopilot.tools import TOOLS, ToolContext, ToolError, run_tool, strict_schema
 
 Q = "Our forecast completion is 18 days late. Can we recover at least {t} days for no more than AED {b}?"
 
@@ -100,7 +100,7 @@ def test_instructions_inside_project_data_are_treated_as_data() -> None:
 
 
 def test_checks_flag_unknown_evidence_and_approval_claims() -> None:
-    from recovery.agents import Finding
+    from pmcopilot.agents import Finding
 
     ctx = ctx_for(tables(INSTANCES[0]))
     f = Finding(
@@ -116,8 +116,8 @@ def test_checks_flag_unknown_evidence_and_approval_claims() -> None:
 
 
 def _unresolved(objectives: set[Any]) -> Any:
-    from recovery import scenarios
-    from recovery.optimizer import SolveResult, SolveStatus
+    from pmcopilot import scenarios
+    from pmcopilot.optimizer import SolveResult, SolveStatus
 
     real = scenarios.solve
 
@@ -138,8 +138,8 @@ def _assert_not_called_impossible(res: Any) -> None:
 
 
 def test_solver_timeout_on_the_forecast_is_reported_as_unresolved(monkeypatch: pytest.MonkeyPatch) -> None:
-    from recovery import scenarios
-    from recovery.optimizer import Objective
+    from pmcopilot import scenarios
+    from pmcopilot.optimizer import Objective
 
     monkeypatch.setattr(scenarios, "solve", _unresolved(set(Objective)))
     res = investigate(ctx_for(tables(INSTANCES[0])), "Can we recover at least 2 days for no more than AED 6,000?")
@@ -149,8 +149,8 @@ def test_solver_timeout_on_the_forecast_is_reported_as_unresolved(monkeypatch: p
 
 
 def test_solver_timeout_on_the_target_is_not_treated_as_infeasible(monkeypatch: pytest.MonkeyPatch) -> None:
-    from recovery import scenarios
-    from recovery.optimizer import Objective
+    from pmcopilot import scenarios
+    from pmcopilot.optimizer import Objective
 
     monkeypatch.setattr(scenarios, "solve", _unresolved({Objective.MIN_COST_FOR_TARGET}))
     ctx = ctx_for(tables(INSTANCES[0]))

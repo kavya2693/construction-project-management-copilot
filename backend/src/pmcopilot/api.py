@@ -25,21 +25,21 @@ from fastapi.responses import JSONResponse, Response
 from pydantic import BaseModel, ConfigDict, Field
 from sqlalchemy import select
 
-from recovery import exports, investigations, service
-from recovery.dataset import OPTIONAL_TABLES, SCHEMA, read_csv_text, read_workbook
-from recovery.db import (
+from pmcopilot import exports, investigations, service
+from pmcopilot.dataset import OPTIONAL_TABLES, SCHEMA, read_csv_text, read_workbook
+from pmcopilot.db import (
     DatasetRevision,
     ImportAttempt,
     ProjectRow,
     init_engine,
     session_scope,
 )
-from recovery.domain import aed_to_fils
-from recovery.inputs import Overrides, build_inputs
-from recovery.ledger import CostLedger, LedgerError
-from recovery.scenarios import ScenarioRequest
-from recovery.service import Actor, ServiceError
-from recovery.settings import REPO_ROOT, get_settings
+from pmcopilot.domain import aed_to_fils
+from pmcopilot.inputs import Overrides, build_inputs
+from pmcopilot.ledger import CostLedger, LedgerError
+from pmcopilot.scenarios import ScenarioRequest
+from pmcopilot.service import Actor, ServiceError
+from pmcopilot.settings import REPO_ROOT, get_settings
 
 MAX_XLSX_ENTRIES = 200
 MAX_XLSX_UNCOMPRESSED = 60_000_000
@@ -315,7 +315,7 @@ def data_dictionary() -> dict[str, Any]:
 
 
 def _convention() -> str:
-    from recovery import calendar
+    from pmcopilot import calendar
 
     return (calendar.__doc__ or "").strip()
 
@@ -424,7 +424,7 @@ def _export_inputs(
     ov = service.overview(a, pid)
     rows = service.compare(a, pid, scenario_ids)["rows"] if scenario_ids else service.list_scenarios(a, pid)[:6]
     plans: dict[str, dict[str, Any]] = {}
-    from recovery.db import ScenarioRow
+    from pmcopilot.db import ScenarioRow
 
     with session_scope() as s:
         _, data = service.project_data(s, pid)
@@ -479,7 +479,7 @@ def evaluation(a: ActorDep) -> dict[str, Any]:
 
 
 def connector_app() -> FastAPI:
-    from recovery.connector import router
+    from pmcopilot.connector import router
 
     app.include_router(router)
     return app
@@ -488,7 +488,7 @@ def connector_app() -> FastAPI:
 def main() -> None:
     import uvicorn
 
-    uvicorn.run("recovery.api:app", host="127.0.0.1", port=8102, workers=1)
+    uvicorn.run("pmcopilot.api:app", host="127.0.0.1", port=8102, workers=1)
 
 
 connector_app()

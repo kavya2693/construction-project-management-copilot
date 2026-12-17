@@ -9,8 +9,8 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
-from recovery.dataset import ImportResult, load_folder, load_tables
-from recovery_synth.generate import PROJECTS, generate
+from pmcopilot.dataset import ImportResult, load_folder, load_tables
+from pmcopilot_synth.generate import PROJECTS, generate
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "generated"
@@ -62,6 +62,6 @@ def ground_truth(pid: str) -> dict[str, Any]:
 
 def raw_tables(pid: str) -> dict[str, list[dict[str, str]]]:
     folder = DATA / pid
-    from recovery.dataset import read_csv_folder
+    from pmcopilot.dataset import read_csv_folder
 
     return read_csv_folder(folder) if folder.exists() else _stringify(generate(_config(pid)))

@@ -16,13 +16,13 @@ from typing import Any
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-from recovery.cpm import ScheduleError, run_cpm
-from recovery.delay import analyse_delays
-from recovery.domain import ProjectData, aed_to_fils, fils_to_aed
-from recovery.inputs import NORMAL, Overrides, build_inputs, release_for
-from recovery.optimizer import Plan
-from recovery.scenarios import ScenarioRequest, analyse, cost_lines, lever_ids
-from recovery.validator import validate_plan
+from pmcopilot.cpm import ScheduleError, run_cpm
+from pmcopilot.delay import analyse_delays
+from pmcopilot.domain import ProjectData, aed_to_fils, fils_to_aed
+from pmcopilot.inputs import NORMAL, Overrides, build_inputs, release_for
+from pmcopilot.optimizer import Plan
+from pmcopilot.scenarios import ScenarioRequest, analyse, cost_lines, lever_ids
+from pmcopilot.validator import validate_plan
 
 
 class Args(BaseModel):

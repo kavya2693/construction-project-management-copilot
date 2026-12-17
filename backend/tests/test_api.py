@@ -34,10 +34,10 @@ TOKENS = {
 def client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient]:
     path = tmp_path_factory.mktemp("db") / "api.sqlite3"
     os.environ.update({"DATABASE_URL": f"sqlite:///{path}", "APPROVAL_CALLBACK_SECRET": SECRET, "SOLVER_TIME_LIMIT_S": "5"})
-    from recovery.settings import get_settings
+    from pmcopilot.settings import get_settings
 
     get_settings.cache_clear()
-    from recovery import api, db, service
+    from pmcopilot import api, db, service
 
     db.init_engine(f"sqlite:///{path}")
     db.Base.metadata.create_all(db.engine())
@@ -269,7 +269,7 @@ def test_exports_are_real_documents(client: TestClient) -> None:
 
 
 def test_export_cells_cannot_become_formulas() -> None:
-    from recovery.exports import _safe
+    from pmcopilot.exports import _safe
 
     assert _safe("=HYPERLINK(1)") == "'=HYPERLINK(1)"
     assert _safe("-2+3+cmd|' /C calc'!A0") == "'-2+3+cmd|' /C calc'!A0"

@@ -10,10 +10,10 @@ from typing import Any
 
 import pytest
 
-from recovery import gateway as gw_mod
-from recovery.gateway import Gateway, GatewayError, LimitReached, Limits, ModelReply, RunBudget
-from recovery.ledger import CostLedger, LedgerError, load_pricing, micro_usd
-from recovery.settings import Settings
+from pmcopilot import gateway as gw_mod
+from pmcopilot.gateway import Gateway, GatewayError, LimitReached, Limits, ModelReply, RunBudget
+from pmcopilot.ledger import CostLedger, LedgerError, load_pricing, micro_usd
+from pmcopilot.settings import Settings
 
 ROOT = Path(__file__).resolve().parents[2]
 PRICING = ROOT / "config" / "model_pricing.json"

@@ -3,8 +3,8 @@ from __future__ import annotations
 from alembic import context
 from sqlalchemy import create_engine, pool
 
-from recovery.db import Base
-from recovery.settings import get_settings
+from pmcopilot.db import Base
+from pmcopilot.settings import get_settings
 
 target_metadata = Base.metadata
 

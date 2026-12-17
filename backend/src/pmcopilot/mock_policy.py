@@ -12,7 +12,7 @@ import json
 import re
 from typing import Any
 
-from recovery.gateway import ModelReply
+from pmcopilot.gateway import ModelReply
 
 ORDER_RE = re.compile(r"\bPO-[A-Z0-9-]+\b")
 

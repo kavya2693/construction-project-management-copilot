@@ -9,10 +9,10 @@ from dataclasses import dataclass, field
 from datetime import timedelta
 from typing import Any
 
-from recovery.cpm import ScheduleError, run_cpm
-from recovery.domain import ProjectData, fils_to_aed
-from recovery.inputs import NORMAL, Overrides, ScheduleInputs, build_inputs
-from recovery.optimizer import (
+from pmcopilot.cpm import ScheduleError, run_cpm
+from pmcopilot.domain import ProjectData, fils_to_aed
+from pmcopilot.inputs import NORMAL, Overrides, ScheduleInputs, build_inputs
+from pmcopilot.optimizer import (
     Objective,
     Plan,
     SolveRequest,
@@ -20,7 +20,7 @@ from recovery.optimizer import (
     SolveStatus,
     solve,
 )
-from recovery.validator import validate_plan
+from pmcopilot.validator import validate_plan
 
 SENSITIVITY_GROUPS = {
     "budget": "approved recovery budget",

@@ -3,10 +3,10 @@ on: [push, pull_request]
 permissions:
   contents: read
 env:
-  RECOVERY_IGNORE_DOTENV: "1"
+  COPILOT_IGNORE_DOTENV: "1"
   APP_MODE: offline
   LIVE_CALLS_ENABLED: "false"
-  RECOVERY_TEST_SOLVER_S: "600"
+  COPILOT_TEST_SOLVER_S: "600"
 jobs:
   backend:
     runs-on: ubuntu-latest

@@ -8,11 +8,11 @@ import pytest
 from evaluation.tiny import INSTANCES, answers, tables
 
 from conftest import SOLVER_S
-from recovery.cpm import run_cpm
-from recovery.dataset import load_tables
-from recovery.inputs import Overrides, build_inputs
-from recovery.optimizer import Objective, SolveRequest, SolveStatus, solve
-from recovery.validator import validate_plan
+from pmcopilot.cpm import run_cpm
+from pmcopilot.dataset import load_tables
+from pmcopilot.inputs import Overrides, build_inputs
+from pmcopilot.optimizer import Objective, SolveRequest, SolveStatus, solve
+from pmcopilot.validator import validate_plan
 
 
 @pytest.mark.parametrize("tiny", INSTANCES, ids=lambda t: t.name)
@@ -57,14 +57,14 @@ def test_precedence_forecast_matches_generator(har) -> None:  # type: ignore[no-
 def test_resource_forecast_never_earlier_than_precedence(har) -> None:  # type: ignore[no-untyped-def]
     inputs = build_inputs(har)
     r = solve(inputs, SolveRequest(Objective.UNCHANGED, time_limit_s=SOLVER_S))
-    assert r.plan is not None, f"unchanged forecast not solved: {r.status} (raise RECOVERY_TEST_SOLVER_S)"
+    assert r.plan is not None, f"unchanged forecast not solved: {r.status} (raise COPILOT_TEST_SOLVER_S)"
     assert r.plan.finish_index >= run_cpm(inputs).finish_index
 
 
 def test_actuals_are_frozen(har) -> None:  # type: ignore[no-untyped-def]
     inputs = build_inputs(har)
     base = solve(inputs, SolveRequest(Objective.UNCHANGED, time_limit_s=SOLVER_S))
-    assert base.plan is not None, f"unchanged forecast not solved: {base.status} (raise RECOVERY_TEST_SOLVER_S)"
+    assert base.plan is not None, f"unchanged forecast not solved: {base.status} (raise COPILOT_TEST_SOLVER_S)"
     u = base.plan.finish_index
     r = solve(inputs, SolveRequest(Objective.MAX_RECOVERY, budget_fils=har.recovery_budget_fils(), time_limit_s=SOLVER_S, finish_bound=u))
     assert r.plan is not None
@@ -78,7 +78,7 @@ def test_actuals_are_frozen(har) -> None:  # type: ignore[no-untyped-def]
 def test_validator_rejects_a_double_booked_crew(har) -> None:  # type: ignore[no-untyped-def]
     inputs = build_inputs(har)
     r = solve(inputs, SolveRequest(Objective.UNCHANGED, time_limit_s=SOLVER_S))
-    assert r.plan is not None, f"unchanged forecast not solved: {r.status} (raise RECOVERY_TEST_SOLVER_S)"
+    assert r.plan is not None, f"unchanged forecast not solved: {r.status} (raise COPILOT_TEST_SOLVER_S)"
     rep = validate_plan(har, r.plan, None, inputs.to_date(r.plan.finish_index), None, 0)
     assert rep.valid, rep.as_dict()
     bad = copy.deepcopy(r.plan)
@@ -92,7 +92,7 @@ def test_validator_rejects_a_double_booked_crew(har) -> None:  # type: ignore[no
 def test_validator_rejects_an_overstated_recovery(har) -> None:  # type: ignore[no-untyped-def]
     inputs = build_inputs(har)
     r = solve(inputs, SolveRequest(Objective.UNCHANGED, time_limit_s=SOLVER_S))
-    assert r.plan is not None, f"unchanged forecast not solved: {r.status} (raise RECOVERY_TEST_SOLVER_S)"
+    assert r.plan is not None, f"unchanged forecast not solved: {r.status} (raise COPILOT_TEST_SOLVER_S)"
     rep = validate_plan(har, r.plan, None, inputs.to_date(r.plan.finish_index), None, 5)
     assert not rep.valid
 
@@ -100,7 +100,7 @@ def test_validator_rejects_an_overstated_recovery(har) -> None:  # type: ignore[
 def test_short_time_limit_is_never_reported_as_infeasible(har) -> None:  # type: ignore[no-untyped-def]
     inputs = build_inputs(har)
     base = solve(inputs, SolveRequest(Objective.UNCHANGED, time_limit_s=SOLVER_S))
-    assert base.plan is not None, f"unchanged forecast not solved: {base.status} (raise RECOVERY_TEST_SOLVER_S)"
+    assert base.plan is not None, f"unchanged forecast not solved: {base.status} (raise COPILOT_TEST_SOLVER_S)"
     u = base.plan.finish_index
     r = solve(inputs, SolveRequest(Objective.MIN_COST_FOR_TARGET, target_finish=u - 12, budget_fils=har.recovery_budget_fils(), time_limit_s=0.05, workers=1, finish_bound=u))
     assert r.status in (SolveStatus.UNKNOWN, SolveStatus.FEASIBLE, SolveStatus.OPTIMAL)
