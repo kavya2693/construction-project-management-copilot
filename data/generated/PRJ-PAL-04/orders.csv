@@ -1,0 +1,4 @@
+project_id,order_id,item,supplier,quantity,unit,order_date,supplier_lead_days,baseline_eta,revised_eta,revision_date,eta_confidence,evidence_id
+PRJ-PAL-04,PO-LIFT-T1,"T1 passenger lift equipment (car, machine, rails)",Fictional Lift Supplier A,2,set,2026-09-22,150,2027-02-19,2027-05-15,2026-09-24,supplier_estimate,EV-PO-LIFT-T1-ETA
+PRJ-PAL-04,PO-FAC-T1,T1 unitised facade panels,Fictional Facade Fabricator B,240,panel,2026-06-20,120,2026-10-18,2026-10-18,,confirmed,EV-PO-FAC-T1-ETA
+PRJ-PAL-04,PO-CHL-T1,T1 air-cooled chillers,Fictional HVAC Supplier C,2,unit,2026-09-22,140,2027-02-09,2027-02-09,,confirmed,EV-PO-CHL-T1-ETA

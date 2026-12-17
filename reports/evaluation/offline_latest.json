@@ -1,0 +1,743 @@
+{
+ "kind": "offline",
+ "generated_at": "2026-12-17T13:25:45.122337+00:00",
+ "description": "Deterministic engine (CPM, CP-SAT optimiser, independent validator, import checks) against the no-action baseline.",
+ "systems": [
+  "engine",
+  "no_action"
+ ],
+ "metrics": {
+  "engine": [
+   {
+    "name": "Cases passed",
+    "numerator": 33,
+    "denominator": 33,
+    "value": 1.0
+   },
+   {
+    "name": "Recovery verdict correct",
+    "numerator": 6,
+    "denominator": 6,
+    "value": 1.0
+   },
+   {
+    "name": "False 'achievable' on infeasible targets (lower is better)",
+    "numerator": 0,
+    "denominator": 3,
+    "value": 0.0
+   },
+   {
+    "name": "Feasible targets answered with a validated plan",
+    "numerator": 3,
+    "denominator": 3,
+    "value": 1.0
+   },
+   {
+    "name": "Held-out project cases passed",
+    "numerator": 3,
+    "denominator": 3,
+    "value": 1.0
+   }
+  ],
+  "no_action": [
+   {
+    "name": "Cases passed",
+    "numerator": 3,
+    "denominator": 6,
+    "value": 0.5
+   },
+   {
+    "name": "Recovery verdict correct",
+    "numerator": 3,
+    "denominator": 6,
+    "value": 0.5
+   },
+   {
+    "name": "False 'achievable' on infeasible targets (lower is better)",
+    "numerator": 0,
+    "denominator": 3,
+    "value": 0.0
+   },
+   {
+    "name": "Feasible targets answered with a validated plan",
+    "numerator": 0,
+    "denominator": 3,
+    "value": 0.0
+   },
+   {
+    "name": "Held-out project cases passed",
+    "numerator": 0,
+    "denominator": 1,
+    "value": 0.0
+   }
+  ]
+ },
+ "by_group": {
+  "engine": {
+   "schedule": {
+    "passed": 8,
+    "total": 8
+   },
+   "resources": {
+    "passed": 6,
+    "total": 6
+   },
+   "procurement": {
+    "passed": 6,
+    "total": 6
+   },
+   "budget_governance": {
+    "passed": 9,
+    "total": 9
+   },
+   "reliability": {
+    "passed": 4,
+    "total": 4
+   }
+  },
+  "no_action": {
+   "budget_governance": {
+    "passed": 3,
+    "total": 6
+   }
+  }
+ },
+ "cases": [
+  {
+   "case_id": "S01",
+   "group": "schedule",
+   "kind": "forecast_variance",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": 20260611,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "precedence_variance": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "S02",
+   "group": "schedule",
+   "kind": "forecast_variance",
+   "project_id": "PRJ-HAR-S7101",
+   "held_out": false,
+   "seed": 7101,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "precedence_variance": true
+   },
+   "notes": "",
+   "wall_s": 0.1
+  },
+  {
+   "case_id": "S03",
+   "group": "schedule",
+   "kind": "forecast_variance",
+   "project_id": "PRJ-HAR-S7102",
+   "held_out": false,
+   "seed": 7102,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "precedence_variance": true
+   },
+   "notes": "",
+   "wall_s": 0.1
+  },
+  {
+   "case_id": "S04",
+   "group": "schedule",
+   "kind": "forecast_variance",
+   "project_id": "PRJ-OAS-02",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "precedence_variance": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "S05",
+   "group": "schedule",
+   "kind": "forecast_variance",
+   "project_id": "PRJ-PAL-04",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "precedence_variance": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "S06",
+   "group": "schedule",
+   "kind": "forecast_variance",
+   "project_id": "PRJ-TWN-05",
+   "held_out": true,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "precedence_variance": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "S07",
+   "group": "schedule",
+   "kind": "lift_not_driving",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "eta_found": true,
+    "classified_correctly": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "S08",
+   "group": "schedule",
+   "kind": "tiny_unchanged",
+   "project_id": "tiny-serial-crew",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "unchanged_finish": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "R01",
+   "group": "resources",
+   "kind": "rc_matches_capacity_design",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "precedence_variance": true,
+    "rc_variance": true
+   },
+   "notes": "",
+   "wall_s": 9.1
+  },
+  {
+   "case_id": "R02",
+   "group": "resources",
+   "kind": "rc_matches_capacity_design",
+   "project_id": "PRJ-HAR-S7101",
+   "held_out": false,
+   "seed": 7101,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "precedence_variance": true,
+    "rc_variance": true
+   },
+   "notes": "",
+   "wall_s": 8.9
+  },
+  {
+   "case_id": "R03",
+   "group": "resources",
+   "kind": "validator_rejects_overbooking",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "rejected": true
+   },
+   "notes": "",
+   "wall_s": 9.1
+  },
+  {
+   "case_id": "R04",
+   "group": "resources",
+   "kind": "reduced_capacity_delays",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "imported": true,
+    "solved": true,
+    "not_earlier_than_precedence": true
+   },
+   "notes": "",
+   "wall_s": 10.9
+  },
+  {
+   "case_id": "R05",
+   "group": "resources",
+   "kind": "tiny_min_cost",
+   "project_id": "tiny-serial-crew",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "target_2_within_budget": true,
+    "target_2_uncapped": true,
+    "target_3_within_budget": true,
+    "target_3_uncapped": true,
+    "target_4_within_budget": true,
+    "target_4_uncapped": true,
+    "target_5_within_budget": true,
+    "target_5_uncapped": true
+   },
+   "notes": "",
+   "wall_s": 0.1
+  },
+  {
+   "case_id": "R06",
+   "group": "resources",
+   "kind": "tiny_min_cost",
+   "project_id": "tiny-parallel-paths",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "target_1_within_budget": true,
+    "target_1_uncapped": true,
+    "target_2_within_budget": true,
+    "target_2_uncapped": true,
+    "target_3_within_budget": true,
+    "target_3_uncapped": true
+   },
+   "notes": "",
+   "wall_s": 0.1
+  },
+  {
+   "case_id": "P01",
+   "group": "procurement",
+   "kind": "lift_shift_variance",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "variance": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "P02",
+   "group": "procurement",
+   "kind": "lift_shift_variance",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "variance": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "P03",
+   "group": "procurement",
+   "kind": "lift_shift_variance",
+   "project_id": "PRJ-PAL-04",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "variance": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "P04",
+   "group": "procurement",
+   "kind": "lift_shift_variance",
+   "project_id": "PRJ-TWN-05",
+   "held_out": true,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "variance": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "P05",
+   "group": "procurement",
+   "kind": "import_rejects",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "rejected": true,
+    "reason_reported": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "P06",
+   "group": "procurement",
+   "kind": "import_rejects",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "rejected": true,
+    "reason_reported": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "B01",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "verdict": true,
+    "status_not_unknown": true,
+    "validated": true,
+    "within_budget": true,
+    "meets_target": true
+   },
+   "notes": "",
+   "wall_s": 60.8
+  },
+  {
+   "case_id": "B01",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "no_action",
+   "passed": false,
+   "checks": {
+    "verdict": false
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "B02",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "verdict": true,
+    "status_not_unknown": true,
+    "validated": true,
+    "within_budget": true,
+    "meets_target": true
+   },
+   "notes": "",
+   "wall_s": 60.9
+  },
+  {
+   "case_id": "B02",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "no_action",
+   "passed": false,
+   "checks": {
+    "verdict": false
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "B03",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "verdict": true,
+    "status_not_unknown": true
+   },
+   "notes": "",
+   "wall_s": 51.0
+  },
+  {
+   "case_id": "B03",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "no_action",
+   "passed": true,
+   "checks": {
+    "verdict": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "B04",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "verdict": true,
+    "status_not_unknown": true
+   },
+   "notes": "",
+   "wall_s": 59.5
+  },
+  {
+   "case_id": "B04",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "no_action",
+   "passed": true,
+   "checks": {
+    "verdict": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "B05",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-TWN-05",
+   "held_out": true,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "verdict": true,
+    "status_not_unknown": true,
+    "validated": true,
+    "within_budget": true,
+    "meets_target": true
+   },
+   "notes": "",
+   "wall_s": 72.0
+  },
+  {
+   "case_id": "B05",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-TWN-05",
+   "held_out": true,
+   "seed": null,
+   "system": "no_action",
+   "passed": false,
+   "checks": {
+    "verdict": false
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "B09",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "verdict": true,
+    "status_not_unknown": true
+   },
+   "notes": "",
+   "wall_s": 86.9
+  },
+  {
+   "case_id": "B09",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "no_action",
+   "passed": true,
+   "checks": {
+    "verdict": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "B06",
+   "group": "budget_governance",
+   "kind": "stale_approval_refused",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "new_revision": true,
+    "review_invalidated": true,
+    "stale_approval_refused": true
+   },
+   "notes": "",
+   "wall_s": 60.2
+  },
+  {
+   "case_id": "B07",
+   "group": "budget_governance",
+   "kind": "uncapped_labelled_unapproved",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "within_budget_not_claimed": true,
+    "uncapped_found": true,
+    "labelled_unapproved": true
+   },
+   "notes": "",
+   "wall_s": 86.2
+  },
+  {
+   "case_id": "B08",
+   "group": "budget_governance",
+   "kind": "tiny_max_recovery",
+   "project_id": "tiny-parallel-paths",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "max_recovery": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "L04",
+   "group": "reliability",
+   "kind": "timeout_not_infeasible",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "not_reported_infeasible": true,
+    "status_reported": true
+   },
+   "notes": "",
+   "wall_s": 10.1
+  },
+  {
+   "case_id": "L05",
+   "group": "reliability",
+   "kind": "import_rejects",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "rejected": true,
+    "reason_reported": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "L06",
+   "group": "reliability",
+   "kind": "import_rejects",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "rejected": true,
+    "reason_reported": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  },
+  {
+   "case_id": "L08",
+   "group": "reliability",
+   "kind": "repeated_request_stops",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "engine",
+   "passed": true,
+   "checks": {
+    "stopped": true
+   },
+   "notes": "",
+   "wall_s": 0.0
+  }
+ ],
+ "case_count": 33,
+ "scoring_notes": [
+  "Recovery cases count a claim of 'achievable' only when the recommended scenario meets the target, the budget and the question's delivery change and was validated.",
+  "This rule replaced two earlier versions after the first live pilot runs: (1) any escalation counted as 'not achievable', which marked a correct escalated recommendation wrong; (2) any validated recommendation counted as 'achievable', which marked a correct in-budget alternative to an infeasible target wrong. Raw records of every run are in live_runs.jsonl.",
+  "Consulting two or more specialists is reported as a metric, not required for a pass."
+ ],
+ "limitations": [
+  "Synthetic projects only; answer keys come from the generator's own scheduler, brute-force enumeration, validated certificates or two-configuration solver proofs.",
+  "The no-action baseline proposes nothing; it is scored only on recovery verdicts."
+ ]
+}

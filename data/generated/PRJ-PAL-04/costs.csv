@@ -1,0 +1,4 @@
+project_id,item_id,category,amount_aed,basis,description,effective_date
+PRJ-PAL-04,C-BASE,baseline,304200000.00,lump sum,Baseline construction budget,2026-03-02
+PRJ-PAL-04,C-COMMIT,commitment,188604000.00,subcontracts and purchase orders,Committed cost to date,2026-10-03
+PRJ-PAL-04,C-REC-01,budget_revision,250000.00,acceleration allowance,Approved recovery budget,2026-09-30

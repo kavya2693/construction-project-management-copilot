@@ -1,0 +1,12 @@
+project_id,gate_id,activity_id,name,kind,responsible_role,status,evidence_id,earliest_review_slot,baseline_slot
+PRJ-OAS-02,GT-G0060,G0060,Foundation structural inspection,inspection,Third-party inspection engineer (fictional),passed,EV-GT-001,,2026-07-29
+PRJ-OAS-02,GT-GT1Z1S,GT1Z1S,T1 zone 1 structural frame inspection,inspection,Third-party inspection engineer (fictional),passed,EV-GT-002,,2026-11-03
+PRJ-OAS-02,GT-GT1Z2S,GT1Z2S,T1 zone 2 structural frame inspection,inspection,Third-party inspection engineer (fictional),pending,EV-GT-003,2027-01-04,2027-02-02
+PRJ-OAS-02,GT-GT1Z3S,GT1Z3S,T1 zone 3 structural frame inspection,inspection,Third-party inspection engineer (fictional),pending,EV-GT-004,2027-04-12,2027-04-14
+PRJ-OAS-02,GT-GT1Z1M,GT1Z1M,T1 zone 1 MEP pre-closure inspection,inspection,Third-party inspection engineer (fictional),pending,EV-GT-005,2026-12-07,2026-12-23
+PRJ-OAS-02,GT-GT1Z2M,GT1Z2M,T1 zone 2 MEP pre-closure inspection,inspection,Third-party inspection engineer (fictional),pending,EV-GT-006,2027-03-01,2027-03-24
+PRJ-OAS-02,GT-GT1Z3M,GT1Z3M,T1 zone 3 MEP pre-closure inspection,inspection,Third-party inspection engineer (fictional),pending,EV-GT-007,2027-05-25,2027-05-18
+PRJ-OAS-02,GT-GT1EL,GT1EL,T1 lift safety inspection,safety,Site HSE manager (fictional),pending,EV-GT-008,2027-08-16,2027-06-07
+PRJ-OAS-02,GT-G0140,G0140,Authority fire and life safety inspection,inspection,Third-party inspection engineer (fictional),pending,EV-GT-009,2027-09-01,2027-08-10
+PRJ-OAS-02,GT-G0155,G0155,Pre-handover site safety audit,safety,Site HSE manager (fictional),pending,EV-GT-010,2027-08-23,2027-08-25
+PRJ-OAS-02,GT-G0015,G0015,Tower crane erection safety inspection,safety,Site HSE manager (fictional),passed,EV-GT-011,,2026-03-24

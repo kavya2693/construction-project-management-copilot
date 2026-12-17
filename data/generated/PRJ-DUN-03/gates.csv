@@ -1,0 +1,14 @@
+project_id,gate_id,activity_id,name,kind,responsible_role,status,evidence_id,earliest_review_slot,baseline_slot
+PRJ-DUN-03,GT-G0060,G0060,Foundation structural inspection,inspection,Third-party inspection engineer (fictional),passed,EV-GT-001,,2026-03-20
+PRJ-DUN-03,GT-GT1Z1S,GT1Z1S,T1 zone 1 structural frame inspection,inspection,Third-party inspection engineer (fictional),passed,EV-GT-002,,2026-05-22
+PRJ-DUN-03,GT-GT1Z2S,GT1Z2S,T1 zone 2 structural frame inspection,inspection,Third-party inspection engineer (fictional),passed,EV-GT-003,,2026-07-22
+PRJ-DUN-03,GT-GT1Z3S,GT1Z3S,T1 zone 3 structural frame inspection,inspection,Third-party inspection engineer (fictional),pending,EV-GT-004,2026-09-22,2026-09-21
+PRJ-DUN-03,GT-GT1Z4S,GT1Z4S,T1 zone 4 structural frame inspection,inspection,Third-party inspection engineer (fictional),pending,EV-GT-005,2026-10-23,2026-11-20
+PRJ-DUN-03,GT-GT1Z1M,GT1Z1M,T1 zone 1 MEP pre-closure inspection,inspection,Third-party inspection engineer (fictional),passed,EV-GT-006,,2026-06-30
+PRJ-DUN-03,GT-GT1Z2M,GT1Z2M,T1 zone 2 MEP pre-closure inspection,inspection,Third-party inspection engineer (fictional),pending,EV-GT-007,2026-09-04,2026-08-31
+PRJ-DUN-03,GT-GT1Z3M,GT1Z3M,T1 zone 3 MEP pre-closure inspection,inspection,Third-party inspection engineer (fictional),pending,EV-GT-008,2026-10-19,2026-10-29
+PRJ-DUN-03,GT-GT1Z4M,GT1Z4M,T1 zone 4 MEP pre-closure inspection,inspection,Third-party inspection engineer (fictional),pending,EV-GT-009,2026-12-21,2026-12-18
+PRJ-DUN-03,GT-GT1EL,GT1EL,T1 lift safety inspection,safety,Site HSE manager (fictional),pending,EV-GT-010,2027-03-02,2026-12-28
+PRJ-DUN-03,GT-G0140,G0140,Authority fire and life safety inspection,inspection,Third-party inspection engineer (fictional),pending,EV-GT-011,2027-03-04,2027-02-15
+PRJ-DUN-03,GT-G0155,G0155,Pre-handover site safety audit,safety,Site HSE manager (fictional),pending,EV-GT-012,2027-03-01,2027-03-01
+PRJ-DUN-03,GT-G0015,G0015,Tower crane erection safety inspection,safety,Site HSE manager (fictional),passed,EV-GT-013,,2025-12-15

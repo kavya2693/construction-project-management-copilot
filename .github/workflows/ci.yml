@@ -1,0 +1,35 @@
+name: ci
+on: [push, pull_request]
+permissions:
+  contents: read
+env:
+  RECOVERY_IGNORE_DOTENV: "1"
+  APP_MODE: offline
+  LIVE_CALLS_ENABLED: "false"
+  RECOVERY_TEST_SOLVER_S: "600"
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: backend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen
+      - run: uv run ruff check src tests ../evaluation
+      - run: uv run ruff format --check src tests ../evaluation
+      - run: uv run mypy
+      - run: uv run pytest -q
+  frontend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: frontend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with: { version: 12.10.1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22.22', cache: pnpm, cache-dependency-path: frontend/pnpm-lock.yaml }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm test
+      - run: pnpm build

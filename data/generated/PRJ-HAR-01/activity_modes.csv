@@ -1,0 +1,101 @@
+project_id,mode_id,activity_id,name,duration,premium_per_day_aed,fixed_cost_aed,approved
+PRJ-HAR-01,M-ST1L11F-XF,ST1L11F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-HAR-01,M-ST1L12F-XF,ST1L12F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-HAR-01,M-ST1L13F-XF,ST1L13F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-HAR-01,M-ST1L14F-XF,ST1L14F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-HAR-01,M-ST1L15F-XF,ST1L15F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-HAR-01,M-ST1L16F-XF,ST1L16F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-HAR-01,M-ST1L17F-XF,ST1L17F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-HAR-01,M-ST1L18F-XF,ST1L18F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-HAR-01,M-ST1RF-XF,ST1RF,Second formwork set with extended shift,7,2600.00,9000.00,true
+PRJ-HAR-01,M-BT1L07-2G,BT1L07,Second blockwork gang,4,2100.00,0.00,true
+PRJ-HAR-01,M-BT1L08-2G,BT1L08,Second blockwork gang,4,2100.00,0.00,true
+PRJ-HAR-01,M-BT1L09-2G,BT1L09,Second blockwork gang,4,2100.00,0.00,true
+PRJ-HAR-01,M-BT1L10-2G,BT1L10,Second blockwork gang,5,2100.00,0.00,true
+PRJ-HAR-01,M-BT1L11-2G,BT1L11,Second blockwork gang,4,2100.00,0.00,true
+PRJ-HAR-01,M-BT1L12-2G,BT1L12,Second blockwork gang,4,2100.00,0.00,true
+PRJ-HAR-01,M-BT1L13-2G,BT1L13,Second blockwork gang,5,2100.00,0.00,true
+PRJ-HAR-01,M-BT1L14-2G,BT1L14,Second blockwork gang,4,2100.00,0.00,true
+PRJ-HAR-01,M-BT1L15-2G,BT1L15,Second blockwork gang,3,2100.00,0.00,true
+PRJ-HAR-01,M-BT1L16-2G,BT1L16,Second blockwork gang,4,2100.00,0.00,true
+PRJ-HAR-01,M-BT1L17-2G,BT1L17,Second blockwork gang,4,2100.00,0.00,true
+PRJ-HAR-01,M-BT1L18-2G,BT1L18,Second blockwork gang,4,2100.00,0.00,true
+PRJ-HAR-01,M-FT1Z2-CR,FT1Z2,Crane-hoisted panel installation,13,1500.00,6000.00,true
+PRJ-HAR-01,M-FT1Z2-MC,FT1Z2,Second mast climber platform,14,2200.00,12000.00,true
+PRJ-HAR-01,M-FT1Z3-CR,FT1Z3,Crane-hoisted panel installation,10,1500.00,6000.00,true
+PRJ-HAR-01,M-FT1Z3-MC,FT1Z3,Second mast climber platform,11,2200.00,12000.00,true
+PRJ-HAR-01,M-MET1L07-OT,MET1L07,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MPT1L07-OT,MPT1L07,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MET1L08-OT,MET1L08,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MPT1L08-OT,MPT1L08,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MET1L09-OT,MET1L09,Overtime shifts (approved hours),3,1800.00,0.00,true
+PRJ-HAR-01,M-MPT1L09-OT,MPT1L09,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MET1L10-OT,MET1L10,Overtime shifts (approved hours),3,1800.00,0.00,true
+PRJ-HAR-01,M-MPT1L10-OT,MPT1L10,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MET1L11-OT,MET1L11,Overtime shifts (approved hours),3,1800.00,0.00,true
+PRJ-HAR-01,M-MPT1L11-OT,MPT1L11,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MET1L12-OT,MET1L12,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MPT1L12-OT,MPT1L12,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-CT1Z2-DS,CT1Z2,Double shift drylining,6,3200.00,4000.00,true
+PRJ-HAR-01,M-MET1L13-OT,MET1L13,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MPT1L13-OT,MPT1L13,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MET1L14-OT,MET1L14,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MPT1L14-OT,MPT1L14,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MET1L15-OT,MET1L15,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MPT1L15-OT,MPT1L15,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MET1L16-OT,MET1L16,Overtime shifts (approved hours),5,1800.00,0.00,true
+PRJ-HAR-01,M-MPT1L16-OT,MPT1L16,Overtime shifts (approved hours),5,1800.00,0.00,true
+PRJ-HAR-01,M-MET1L17-OT,MET1L17,Overtime shifts (approved hours),5,1800.00,0.00,true
+PRJ-HAR-01,M-MPT1L17-OT,MPT1L17,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MET1L18-OT,MET1L18,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-HAR-01,M-MPT1L18-OT,MPT1L18,Overtime shifts (approved hours),3,1800.00,0.00,true
+PRJ-HAR-01,M-CT1Z3-DS,CT1Z3,Double shift drylining,7,3200.00,4000.00,true
+PRJ-HAR-01,M-WT1L01-2C,WT1L01,Additional finishing crew,5,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L01-OT,JT1L01,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L02-2C,WT1L02,Additional finishing crew,4,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L02-OT,JT1L02,Overtime shifts (approved hours),4,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L03-2C,WT1L03,Additional finishing crew,5,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L03-OT,JT1L03,Overtime shifts (approved hours),4,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L04-2C,WT1L04,Additional finishing crew,6,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L04-OT,JT1L04,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L05-2C,WT1L05,Additional finishing crew,5,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L05-OT,JT1L05,Overtime shifts (approved hours),4,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L06-2C,WT1L06,Additional finishing crew,5,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L06-OT,JT1L06,Overtime shifts (approved hours),6,1600.00,0.00,true
+PRJ-HAR-01,M-M2T1Z1-OT,M2T1Z1,Overtime shifts (approved hours),6,3500.00,0.00,true
+PRJ-HAR-01,M-MTT1Z1-OT,MTT1Z1,Weekend testing (unapproved by client),3,2000.00,0.00,false
+PRJ-HAR-01,M-WT1L07-2C,WT1L07,Additional finishing crew,5,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L07-OT,JT1L07,Overtime shifts (approved hours),6,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L08-2C,WT1L08,Additional finishing crew,4,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L08-OT,JT1L08,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L09-2C,WT1L09,Additional finishing crew,5,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L09-OT,JT1L09,Overtime shifts (approved hours),4,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L10-2C,WT1L10,Additional finishing crew,5,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L10-OT,JT1L10,Overtime shifts (approved hours),4,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L11-2C,WT1L11,Additional finishing crew,4,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L11-OT,JT1L11,Overtime shifts (approved hours),4,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L12-2C,WT1L12,Additional finishing crew,5,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L12-OT,JT1L12,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-HAR-01,M-M2T1Z2-OT,M2T1Z2,Overtime shifts (approved hours),8,3500.00,0.00,true
+PRJ-HAR-01,M-MTT1Z2-OT,MTT1Z2,Weekend testing (unapproved by client),3,2000.00,0.00,false
+PRJ-HAR-01,M-WT1L13-2C,WT1L13,Additional finishing crew,5,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L13-OT,JT1L13,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L14-2C,WT1L14,Additional finishing crew,5,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L14-OT,JT1L14,Overtime shifts (approved hours),4,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L15-2C,WT1L15,Additional finishing crew,4,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L15-OT,JT1L15,Overtime shifts (approved hours),4,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L16-2C,WT1L16,Additional finishing crew,5,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L16-OT,JT1L16,Overtime shifts (approved hours),6,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L17-2C,WT1L17,Additional finishing crew,5,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L17-OT,JT1L17,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-HAR-01,M-WT1L18-2C,WT1L18,Additional finishing crew,5,2400.00,0.00,true
+PRJ-HAR-01,M-JT1L18-OT,JT1L18,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-HAR-01,M-M2T1Z3-OT,M2T1Z3,Overtime shifts (approved hours),6,3500.00,0.00,true
+PRJ-HAR-01,M-MTT1Z3-OT,MTT1Z3,Weekend testing (unapproved by client),3,2000.00,0.00,false
+PRJ-HAR-01,M-RT1PC-OT,RT1PC,Overtime shifts (approved hours),7,2800.00,0.00,true
+PRJ-HAR-01,M-ET1I1-2T,ET1I1,Second lift installation team,16,2600.00,15000.00,true
+PRJ-HAR-01,M-ET1I2-2T,ET1I2,Second lift installation team,16,2600.00,15000.00,true
+PRJ-HAR-01,M-K0110-PT,K0110,Parallel balancing teams,6,4500.00,8000.00,true
+PRJ-HAR-01,M-K0120-PT,K0120,Parallel fire alarm test teams,7,5200.00,9000.00,true
+PRJ-HAR-01,M-K0130-OT,K0130,Overtime integration shifts,6,3000.00,0.00,true
+PRJ-HAR-01,M-K0150-XT,K0150,Extra snagging teams,8,3800.00,5000.00,true

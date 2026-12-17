@@ -1,0 +1,2 @@
+project_id,name,timezone,status_date,baseline_start,contract_completion,calendar_id,finish_activity_id,currency,duration_unit,synthetic
+PRJ-PAL-04,Palm Terrace Residences (fictional),Asia/Dubai,2026-10-03,2026-03-02,2027-06-23,CAL-SITE,A9999,AED,working_day,true

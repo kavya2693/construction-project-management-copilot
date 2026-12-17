@@ -1,0 +1,2 @@
+project_id,option_id,name,fixed_cost_aed,description,approved
+PRJ-TWN-05,RS-SNAG,Snagging after fire alarm testing,14000.00,Start snagging once fire alarm testing completes; handover still waits for the authority inspection,true

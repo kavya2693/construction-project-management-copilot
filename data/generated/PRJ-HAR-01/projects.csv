@@ -1,0 +1,2 @@
+project_id,name,timezone,status_date,baseline_start,contract_completion,calendar_id,finish_activity_id,currency,duration_unit,synthetic
+PRJ-HAR-01,Harbour Crest Residences (fictional),Asia/Dubai,2026-11-30,2026-02-23,2027-07-09,CAL-SITE,A9999,AED,working_day,true

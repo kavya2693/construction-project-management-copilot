@@ -1,0 +1,3 @@
+project_id,calendar_id,name,working_weekdays
+PRJ-TWN-05,CAL-SITE,Site works calendar,"Mon,Tue,Wed,Thu,Sat"
+PRJ-TWN-05,CAL-AUTH,Inspection and review calendar,"Mon,Tue,Wed,Thu"

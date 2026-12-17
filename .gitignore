@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+var/
+data/external/
+reports/evaluation/live_runs.jsonl
+__pycache__/
+*.pyc
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+.DS_Store

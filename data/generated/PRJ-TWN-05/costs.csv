@@ -1,0 +1,4 @@
+project_id,item_id,category,amount_aed,basis,description,effective_date
+PRJ-TWN-05,C-BASE,baseline,405000000.00,lump sum,Baseline construction budget,2026-03-02
+PRJ-TWN-05,C-COMMIT,commitment,251100000.00,subcontracts and purchase orders,Committed cost to date,2026-10-26
+PRJ-TWN-05,C-REC-01,budget_revision,250000.00,acceleration allowance,Approved recovery budget,2026-10-23

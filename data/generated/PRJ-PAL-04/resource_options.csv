@@ -1,0 +1,7 @@
+project_id,option_id,resource_id,extra_units,window_start,window_end,mobilisation_aed,daily_rate_aed,description,approved
+PRJ-PAL-04,RO-FIN-1,CR-FIN,2,2026-12-28,2027-04-26,18000.00,900.00,Hire two additional finishing crews (labour supply subcontract),true
+PRJ-PAL-04,RO-DRY-1,CR-DRY,1,2026-12-18,2027-03-17,12000.00,700.00,Additional drylining crew,true
+PRJ-PAL-04,RO-BLK-1,CR-BLOCK,1,2026-11-04,2027-02-01,8000.00,400.00,Additional blockwork gang,true
+PRJ-PAL-04,RO-MAST-1,EQ-MAST,1,2026-10-31,2027-02-07,25000.00,600.00,Rent a second mast climbing platform,true
+PRJ-PAL-04,RO-COMM-1,CR-COMM,1,2027-04-10,2027-06-23,15000.00,1200.00,Second commissioning team (specialist subcontract),true
+PRJ-PAL-04,RO-LIFT-1,CR-LIFT,1,2027-02-14,2027-04-24,20000.00,1100.00,Second lift installation team from supplier,true

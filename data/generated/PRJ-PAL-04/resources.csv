@@ -1,0 +1,19 @@
+project_id,resource_id,name,kind,skill,capacity,calendar_id,subcontractor,available_from,available_to
+PRJ-PAL-04,CR-GEN,General labour gang,crew,general,1,CAL-SITE,,,
+PRJ-PAL-04,CR-PILE,Piling crew,crew,piling,1,CAL-SITE,Fictional Piling Sub D,,
+PRJ-PAL-04,CR-FORM,Formwork crew,crew,formwork,1,CAL-SITE,,,
+PRJ-PAL-04,CR-REBAR,Rebar crew,crew,rebar,1,CAL-SITE,,,
+PRJ-PAL-04,CR-BLOCK,Blockwork gang,crew,masonry,6,CAL-SITE,,,
+PRJ-PAL-04,CR-FACADE,Facade installation crew,crew,facade,1,CAL-SITE,Fictional Facade Fabricator B,2026-10-21,2027-05-05
+PRJ-PAL-04,CR-ELEC,Electrical crew,crew,electrical,6,CAL-SITE,,,
+PRJ-PAL-04,CR-PLUMB,Plumbing crew,crew,plumbing,6,CAL-SITE,,,
+PRJ-PAL-04,CR-HVAC,HVAC crew,crew,hvac,2,CAL-SITE,,,
+PRJ-PAL-04,CR-DRY,Drylining crew,crew,drylining,1,CAL-SITE,,,
+PRJ-PAL-04,CR-FIN,Finishing crew,crew,finishes,8,CAL-SITE,,,
+PRJ-PAL-04,CR-FIT,Joinery and fit-out crew,crew,joinery,8,CAL-SITE,,,
+PRJ-PAL-04,CR-ROOF,Roofing crew,crew,roofing,1,CAL-SITE,,,
+PRJ-PAL-04,CR-LIFT,Lift installation team,crew,elevator,1,CAL-SITE,Fictional Lift Supplier A,2027-02-28,2027-08-04
+PRJ-PAL-04,CR-COMM,Testing and commissioning team,crew,commissioning,2,CAL-SITE,,,
+PRJ-PAL-04,EQ-CRANE,Tower crane,equipment,tower_crane,1,CAL-SITE,,,
+PRJ-PAL-04,EQ-PUMP,Concrete pump,equipment,pump,1,CAL-SITE,,,
+PRJ-PAL-04,EQ-MAST,Mast climbing work platform,equipment,mast_climber,1,CAL-SITE,,,

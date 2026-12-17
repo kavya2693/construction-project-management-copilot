@@ -1,0 +1,7 @@
+project_id,order_id,item,supplier,quantity,unit,order_date,supplier_lead_days,baseline_eta,revised_eta,revision_date,eta_confidence,evidence_id
+PRJ-TWN-05,PO-LIFT-T1,"T1 passenger lift equipment (car, machine, rails)",Fictional Lift Supplier A,2,set,2026-08-10,150,2027-01-07,2027-05-03,2026-10-17,supplier_estimate,EV-PO-LIFT-T1-ETA
+PRJ-TWN-05,PO-FAC-T1,T1 unitised facade panels,Fictional Facade Fabricator B,240,panel,2026-06-07,120,2026-10-05,2026-10-05,,confirmed,EV-PO-FAC-T1-ETA
+PRJ-TWN-05,PO-CHL-T1,T1 air-cooled chillers,Fictional HVAC Supplier C,2,unit,2026-08-14,140,2027-01-01,2027-01-01,,confirmed,EV-PO-CHL-T1-ETA
+PRJ-TWN-05,PO-LIFT-T2,"T2 passenger lift equipment (car, machine, rails)",Fictional Lift Supplier A,2,set,2026-08-11,150,2027-01-08,2027-05-03,2026-10-17,supplier_estimate,EV-PO-LIFT-T2-ETA
+PRJ-TWN-05,PO-FAC-T2,T2 unitised facade panels,Fictional Facade Fabricator B,240,panel,2026-06-07,120,2026-10-05,2026-10-05,,confirmed,EV-PO-FAC-T2-ETA
+PRJ-TWN-05,PO-CHL-T2,T2 air-cooled chillers,Fictional HVAC Supplier C,2,unit,2026-08-28,140,2027-01-15,2027-01-15,,confirmed,EV-PO-CHL-T2-ETA

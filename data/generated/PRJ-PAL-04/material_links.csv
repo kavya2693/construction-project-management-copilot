@@ -1,0 +1,6 @@
+project_id,order_id,activity_id,quantity_required,sequence
+PRJ-PAL-04,PO-LIFT-T1,ET1I1,1,1
+PRJ-PAL-04,PO-LIFT-T1,ET1I2,1,2
+PRJ-PAL-04,PO-FAC-T1,FT1Z1,120,1
+PRJ-PAL-04,PO-FAC-T1,FT1Z2,120,2
+PRJ-PAL-04,PO-CHL-T1,RT1PL,2,1

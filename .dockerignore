@@ -1,0 +1,13 @@
+.env
+.env.*
+var
+data/external
+**/.venv
+**/node_modules
+**/__pycache__
+**/.mypy_cache
+**/.ruff_cache
+**/.pytest_cache
+frontend/dist
+reports/evaluation/live_runs.jsonl
+.git

@@ -1,0 +1,2 @@
+project_id,name,timezone,status_date,baseline_start,contract_completion,calendar_id,finish_activity_id,currency,duration_unit,synthetic
+PRJ-TWN-05,"Twin Sails Towers (fictional, held out)",Asia/Dubai,2026-10-26,2026-03-02,2027-06-02,CAL-SITE,A9999,AED,working_day,true

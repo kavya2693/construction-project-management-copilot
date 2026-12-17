@@ -1,0 +1,11 @@
+project_id,option_id,order_id,name,charge_aed,is_default,approved
+PRJ-TWN-05,PO-LIFT-T1-STD,PO-LIFT-T1,Committed delivery schedule,0.00,true,true
+PRJ-TWN-05,PO-LIFT-T1-EXP,PO-LIFT-T1,Expedited freight for remaining items,46000.00,false,true
+PRJ-TWN-05,PO-FAC-T1-STD,PO-FAC-T1,Committed delivery schedule,0.00,true,true
+PRJ-TWN-05,PO-FAC-T1-EXP,PO-FAC-T1,Expedited freight for remaining items,38000.00,false,true
+PRJ-TWN-05,PO-CHL-T1-STD,PO-CHL-T1,Committed delivery schedule,0.00,true,true
+PRJ-TWN-05,PO-LIFT-T2-STD,PO-LIFT-T2,Committed delivery schedule,0.00,true,true
+PRJ-TWN-05,PO-LIFT-T2-EXP,PO-LIFT-T2,Expedited freight for remaining items,46000.00,false,true
+PRJ-TWN-05,PO-FAC-T2-STD,PO-FAC-T2,Committed delivery schedule,0.00,true,true
+PRJ-TWN-05,PO-FAC-T2-EXP,PO-FAC-T2,Expedited freight for remaining items,38000.00,false,true
+PRJ-TWN-05,PO-CHL-T2-STD,PO-CHL-T2,Committed delivery schedule,0.00,true,true

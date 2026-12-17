@@ -1,0 +1,4 @@
+project_id,item_id,category,amount_aed,basis,description,effective_date
+PRJ-HAR-01,C-BASE,baseline,345600000.00,lump sum,Baseline construction budget,2026-02-23
+PRJ-HAR-01,C-COMMIT,commitment,214272000.00,subcontracts and purchase orders,Committed cost to date,2026-11-30
+PRJ-HAR-01,C-REC-01,budget_revision,250000.00,acceleration allowance,Approved recovery budget,2026-11-27

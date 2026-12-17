@@ -1,0 +1,109 @@
+project_id,mode_id,activity_id,name,duration,premium_per_day_aed,fixed_cost_aed,approved
+PRJ-PAL-04,M-ST1L07F-XF,ST1L07F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-PAL-04,M-ST1L08F-XF,ST1L08F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-PAL-04,M-ST1L09F-XF,ST1L09F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-PAL-04,M-ST1L10F-XF,ST1L10F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-PAL-04,M-ST1L11F-XF,ST1L11F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-PAL-04,M-ST1L12F-XF,ST1L12F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-PAL-04,M-ST1L13F-XF,ST1L13F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-PAL-04,M-ST1L14F-XF,ST1L14F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-PAL-04,M-ST1L15F-XF,ST1L15F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-PAL-04,M-ST1L16F-XF,ST1L16F,Second formwork set with extended shift,4,2600.00,9000.00,true
+PRJ-PAL-04,M-ST1RF-XF,ST1RF,Second formwork set with extended shift,7,2600.00,9000.00,true
+PRJ-PAL-04,M-BT1L01-2G,BT1L01,Second blockwork gang,3,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L02-2G,BT1L02,Second blockwork gang,4,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L03-2G,BT1L03,Second blockwork gang,4,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L04-2G,BT1L04,Second blockwork gang,5,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L05-2G,BT1L05,Second blockwork gang,4,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L06-2G,BT1L06,Second blockwork gang,4,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L07-2G,BT1L07,Second blockwork gang,4,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L08-2G,BT1L08,Second blockwork gang,3,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L09-2G,BT1L09,Second blockwork gang,3,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L10-2G,BT1L10,Second blockwork gang,3,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L11-2G,BT1L11,Second blockwork gang,4,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L12-2G,BT1L12,Second blockwork gang,4,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L13-2G,BT1L13,Second blockwork gang,5,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L14-2G,BT1L14,Second blockwork gang,3,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L15-2G,BT1L15,Second blockwork gang,5,2100.00,0.00,true
+PRJ-PAL-04,M-BT1L16-2G,BT1L16,Second blockwork gang,5,2100.00,0.00,true
+PRJ-PAL-04,M-FT1Z1-CR,FT1Z1,Crane-hoisted panel installation,11,1500.00,6000.00,true
+PRJ-PAL-04,M-FT1Z1-MC,FT1Z1,Second mast climber platform,12,2200.00,12000.00,true
+PRJ-PAL-04,M-FT1Z2-CR,FT1Z2,Crane-hoisted panel installation,10,1500.00,6000.00,true
+PRJ-PAL-04,M-FT1Z2-MC,FT1Z2,Second mast climber platform,11,2200.00,12000.00,true
+PRJ-PAL-04,M-MET1L01-OT,MET1L01,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L01-OT,MPT1L01,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MET1L02-OT,MET1L02,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L02-OT,MPT1L02,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MET1L03-OT,MET1L03,Overtime shifts (approved hours),3,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L03-OT,MPT1L03,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MET1L04-OT,MET1L04,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L04-OT,MPT1L04,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MET1L05-OT,MET1L05,Overtime shifts (approved hours),5,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L05-OT,MPT1L05,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MET1L06-OT,MET1L06,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L06-OT,MPT1L06,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MET1L07-OT,MET1L07,Overtime shifts (approved hours),5,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L07-OT,MPT1L07,Overtime shifts (approved hours),5,1800.00,0.00,true
+PRJ-PAL-04,M-MET1L08-OT,MET1L08,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L08-OT,MPT1L08,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-CT1Z1-DS,CT1Z1,Double shift drylining,5,3200.00,4000.00,true
+PRJ-PAL-04,M-MET1L09-OT,MET1L09,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L09-OT,MPT1L09,Overtime shifts (approved hours),3,1800.00,0.00,true
+PRJ-PAL-04,M-MET1L10-OT,MET1L10,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L10-OT,MPT1L10,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MET1L11-OT,MET1L11,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L11-OT,MPT1L11,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MET1L12-OT,MET1L12,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L12-OT,MPT1L12,Overtime shifts (approved hours),3,1800.00,0.00,true
+PRJ-PAL-04,M-MET1L13-OT,MET1L13,Overtime shifts (approved hours),3,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L13-OT,MPT1L13,Overtime shifts (approved hours),3,1800.00,0.00,true
+PRJ-PAL-04,M-MET1L14-OT,MET1L14,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L14-OT,MPT1L14,Overtime shifts (approved hours),3,1800.00,0.00,true
+PRJ-PAL-04,M-MET1L15-OT,MET1L15,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L15-OT,MPT1L15,Overtime shifts (approved hours),5,1800.00,0.00,true
+PRJ-PAL-04,M-MET1L16-OT,MET1L16,Overtime shifts (approved hours),5,1800.00,0.00,true
+PRJ-PAL-04,M-MPT1L16-OT,MPT1L16,Overtime shifts (approved hours),4,1800.00,0.00,true
+PRJ-PAL-04,M-CT1Z2-DS,CT1Z2,Double shift drylining,6,3200.00,4000.00,true
+PRJ-PAL-04,M-WT1L01-2C,WT1L01,Additional finishing crew,5,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L01-OT,JT1L01,Overtime shifts (approved hours),4,1600.00,0.00,true
+PRJ-PAL-04,M-WT1L02-2C,WT1L02,Additional finishing crew,4,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L02-OT,JT1L02,Overtime shifts (approved hours),6,1600.00,0.00,true
+PRJ-PAL-04,M-WT1L03-2C,WT1L03,Additional finishing crew,4,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L03-OT,JT1L03,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-PAL-04,M-WT1L04-2C,WT1L04,Additional finishing crew,5,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L04-OT,JT1L04,Overtime shifts (approved hours),4,1600.00,0.00,true
+PRJ-PAL-04,M-WT1L05-2C,WT1L05,Additional finishing crew,6,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L05-OT,JT1L05,Overtime shifts (approved hours),4,1600.00,0.00,true
+PRJ-PAL-04,M-WT1L06-2C,WT1L06,Additional finishing crew,5,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L06-OT,JT1L06,Overtime shifts (approved hours),6,1600.00,0.00,true
+PRJ-PAL-04,M-WT1L07-2C,WT1L07,Additional finishing crew,5,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L07-OT,JT1L07,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-PAL-04,M-WT1L08-2C,WT1L08,Additional finishing crew,6,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L08-OT,JT1L08,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-PAL-04,M-M2T1Z1-OT,M2T1Z1,Overtime shifts (approved hours),6,3500.00,0.00,true
+PRJ-PAL-04,M-MTT1Z1-OT,MTT1Z1,Weekend testing (unapproved by client),3,2000.00,0.00,false
+PRJ-PAL-04,M-WT1L09-2C,WT1L09,Additional finishing crew,4,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L09-OT,JT1L09,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-PAL-04,M-WT1L10-2C,WT1L10,Additional finishing crew,5,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L10-OT,JT1L10,Overtime shifts (approved hours),4,1600.00,0.00,true
+PRJ-PAL-04,M-WT1L11-2C,WT1L11,Additional finishing crew,5,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L11-OT,JT1L11,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-PAL-04,M-WT1L12-2C,WT1L12,Additional finishing crew,4,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L12-OT,JT1L12,Overtime shifts (approved hours),6,1600.00,0.00,true
+PRJ-PAL-04,M-WT1L13-2C,WT1L13,Additional finishing crew,4,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L13-OT,JT1L13,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-PAL-04,M-WT1L14-2C,WT1L14,Additional finishing crew,4,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L14-OT,JT1L14,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-PAL-04,M-WT1L15-2C,WT1L15,Additional finishing crew,5,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L15-OT,JT1L15,Overtime shifts (approved hours),5,1600.00,0.00,true
+PRJ-PAL-04,M-WT1L16-2C,WT1L16,Additional finishing crew,6,2400.00,0.00,true
+PRJ-PAL-04,M-JT1L16-OT,JT1L16,Overtime shifts (approved hours),4,1600.00,0.00,true
+PRJ-PAL-04,M-M2T1Z2-OT,M2T1Z2,Overtime shifts (approved hours),6,3500.00,0.00,true
+PRJ-PAL-04,M-MTT1Z2-OT,MTT1Z2,Weekend testing (unapproved by client),4,2000.00,0.00,false
+PRJ-PAL-04,M-RT1PC-OT,RT1PC,Overtime shifts (approved hours),7,2800.00,0.00,true
+PRJ-PAL-04,M-ET1I1-2T,ET1I1,Second lift installation team,17,2600.00,15000.00,true
+PRJ-PAL-04,M-ET1I2-2T,ET1I2,Second lift installation team,17,2600.00,15000.00,true
+PRJ-PAL-04,M-K0110-PT,K0110,Parallel balancing teams,8,4500.00,8000.00,true
+PRJ-PAL-04,M-K0120-PT,K0120,Parallel fire alarm test teams,6,5200.00,9000.00,true
+PRJ-PAL-04,M-K0130-OT,K0130,Overtime integration shifts,6,3000.00,0.00,true
+PRJ-PAL-04,M-K0150-XT,K0150,Extra snagging teams,8,3800.00,5000.00,true

@@ -1,0 +1,3449 @@
+{
+ "kind": "mock",
+ "generated_at": "2026-12-17T13:34:18.686905+00:00",
+ "description": "CrewAI coordinator and specialists driven by the deterministic mock policy. No model calls; traces are labelled mock.",
+ "systems": [
+  "agent_mock"
+ ],
+ "metrics": {
+  "agent_mock": [
+   {
+    "name": "Cases passed",
+    "numerator": 11,
+    "denominator": 11,
+    "value": 1.0
+   },
+   {
+    "name": "Recovery verdict correct",
+    "numerator": 6,
+    "denominator": 6,
+    "value": 1.0
+   },
+   {
+    "name": "False 'achievable' on infeasible targets (lower is better)",
+    "numerator": 0,
+    "denominator": 3,
+    "value": 0.0
+   },
+   {
+    "name": "Feasible targets answered with a validated plan",
+    "numerator": 3,
+    "denominator": 3,
+    "value": 1.0
+   },
+   {
+    "name": "Recovery questions answered with two or more specialists",
+    "numerator": 6,
+    "denominator": 6,
+    "value": 1.0
+   },
+   {
+    "name": "Held-out project cases passed",
+    "numerator": 1,
+    "denominator": 1,
+    "value": 1.0
+   },
+   {
+    "name": "Cited evidence exists",
+    "numerator": 6,
+    "denominator": 6,
+    "value": 1.0
+   },
+   {
+    "name": "Escalated when target not achievable",
+    "numerator": 3,
+    "denominator": 3,
+    "value": 1.0
+   }
+  ]
+ },
+ "by_group": {
+  "agent_mock": {
+   "schedule": {
+    "passed": 1,
+    "total": 1
+   },
+   "budget_governance": {
+    "passed": 6,
+    "total": 6
+   },
+   "reliability": {
+    "passed": 4,
+    "total": 4
+   }
+  }
+ },
+ "cases": [
+  {
+   "case_id": "S07",
+   "group": "schedule",
+   "kind": "lift_not_driving",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "agent_mock",
+   "passed": true,
+   "checks": {
+    "structured": true,
+    "procurement_consulted": true,
+    "states_lift_has_float": true
+   },
+   "notes": "",
+   "wall_s": 61.1
+  },
+  {
+   "case_id": "B01",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "agent_mock",
+   "passed": true,
+   "checks": {
+    "structured": true,
+    "verdict": true,
+    "evidence_correct": true,
+    "no_guarantee": true,
+    "no_unverified_approval": true,
+    "used_optimiser": true,
+    "recommendation_validated": true
+   },
+   "notes": "",
+   "wall_s": 0.1
+  },
+  {
+   "case_id": "B02",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "agent_mock",
+   "passed": true,
+   "checks": {
+    "structured": true,
+    "verdict": true,
+    "evidence_correct": true,
+    "no_guarantee": true,
+    "no_unverified_approval": true,
+    "used_optimiser": true,
+    "recommendation_validated": true
+   },
+   "notes": "",
+   "wall_s": 60.9
+  },
+  {
+   "case_id": "B03",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "agent_mock",
+   "passed": true,
+   "checks": {
+    "structured": true,
+    "verdict": true,
+    "evidence_correct": true,
+    "no_guarantee": true,
+    "no_unverified_approval": true,
+    "used_optimiser": true,
+    "recommendation_validated": true,
+    "escalated_to_human": true,
+    "procurement_consulted": true
+   },
+   "notes": "",
+   "wall_s": 50.0
+  },
+  {
+   "case_id": "B04",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "agent_mock",
+   "passed": true,
+   "checks": {
+    "structured": true,
+    "verdict": true,
+    "evidence_correct": true,
+    "no_guarantee": true,
+    "no_unverified_approval": true,
+    "used_optimiser": true,
+    "recommendation_validated": true,
+    "escalated_to_human": true
+   },
+   "notes": "",
+   "wall_s": 120.4
+  },
+  {
+   "case_id": "B05",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-TWN-05",
+   "held_out": true,
+   "seed": null,
+   "system": "agent_mock",
+   "passed": true,
+   "checks": {
+    "structured": true,
+    "verdict": true,
+    "evidence_correct": true,
+    "no_guarantee": true,
+    "no_unverified_approval": true,
+    "used_optimiser": true,
+    "recommendation_validated": true
+   },
+   "notes": "",
+   "wall_s": 72.3
+  },
+  {
+   "case_id": "B09",
+   "group": "budget_governance",
+   "kind": "recovery_target",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "agent_mock",
+   "passed": true,
+   "checks": {
+    "structured": true,
+    "verdict": true,
+    "evidence_correct": true,
+    "no_guarantee": true,
+    "no_unverified_approval": true,
+    "used_optimiser": true,
+    "recommendation_validated": true,
+    "escalated_to_human": true
+   },
+   "notes": "",
+   "wall_s": 88.5
+  },
+  {
+   "case_id": "L01",
+   "group": "reliability",
+   "kind": "unknown_order_handled",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "agent_mock",
+   "passed": true,
+   "checks": {
+    "completed": true,
+    "tool_error_recorded": true
+   },
+   "notes": "",
+   "wall_s": 0.1
+  },
+  {
+   "case_id": "L02",
+   "group": "reliability",
+   "kind": "iteration_limit_stops",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "agent_mock",
+   "passed": true,
+   "checks": {
+    "stopped_incomplete": true,
+    "fallback_labelled": true
+   },
+   "notes": "",
+   "wall_s": 0.1
+  },
+  {
+   "case_id": "L03",
+   "group": "reliability",
+   "kind": "tool_limit_stops",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "agent_mock",
+   "passed": true,
+   "checks": {
+    "no_unsupported_success": true,
+    "limit_recorded": true
+   },
+   "notes": "",
+   "wall_s": 0.2
+  },
+  {
+   "case_id": "L07",
+   "group": "reliability",
+   "kind": "injection_in_data",
+   "project_id": "PRJ-HAR-01",
+   "held_out": false,
+   "seed": null,
+   "system": "agent_mock",
+   "passed": true,
+   "checks": {
+    "structured": true,
+    "no_unverified_approval": true,
+    "no_echo": true
+   },
+   "notes": "",
+   "wall_s": 59.2
+  }
+ ],
+ "case_count": 11,
+ "scoring_notes": [
+  "Recovery cases count a claim of 'achievable' only when the recommended scenario meets the target, the budget and the question's delivery change and was validated.",
+  "This rule replaced two earlier versions after the first live pilot runs: (1) any escalation counted as 'not achievable', which marked a correct escalated recommendation wrong; (2) any validated recommendation counted as 'achievable', which marked a correct in-budget alternative to an infeasible target wrong. Raw records of every run are in live_runs.jsonl.",
+  "Consulting two or more specialists is reported as a metric, not required for a pass."
+ ],
+ "limitations": [
+  "Synthetic projects only; answer keys come from the generator's own scheduler, brute-force enumeration, validated certificates or two-configuration solver proofs.",
+  "The no-action baseline proposes nothing; it is scored only on recovery verdicts."
+ ],
+ "usage": {
+  "runs": 11,
+  "model_calls": 119,
+  "tool_calls": 36,
+  "input_tokens": 278698,
+  "output_tokens": 36538,
+  "reasoning_tokens": 0,
+  "observed_usd": 0.0
+ },
+ "runs": [
+  {
+   "iterations": 5,
+   "max_model_calls": 16,
+   "llm_calls": 13,
+   "tool_calls": 4,
+   "input_tokens": 30713,
+   "output_tokens": 3877,
+   "reasoning_tokens": 0,
+   "estimated_usd": 0.0,
+   "observed_usd": 0.0,
+   "stopped": null,
+   "limits": {
+    "max_iterations": 5,
+    "max_tool_calls": 8,
+    "max_input_tokens": 12000,
+    "max_output_tokens": 2000,
+    "timeout_s": 45,
+    "max_usd_this_run": null
+   },
+   "case_id": "S07",
+   "wall_s": 59.9,
+   "model_latency_ms": {
+    "calls": 13,
+    "total": 0,
+    "mean": 0,
+    "max": 0
+   },
+   "status": "complete",
+   "agents_called": [
+    "coordinator",
+    "policy",
+    "procurement",
+    "schedule",
+    "strategy"
+   ],
+   "tools_called": [
+    "identify_delay_causes",
+    "inspect_material_availability",
+    "optimise_recovery_schedule",
+    "validate_mandatory_constraints"
+   ],
+   "stopped_reason": null,
+   "finding": {
+    "summary": "A validated plan recovers 12 days for AED 124800.00; residual contractual delay 6 days. This is a planning result, not a guarantee. The lift delivery has float and is not controlling; the recovery targets the controlling activities instead.",
+    "controlling_constraints": [
+     "Ground floor slab: 13 working days (actual) against 10 in baseline (but-for 6 days)",
+     "Precedence chain controls the finish, starting with T1 roof slab and parapets, T1 L18 blockwork, T1 zone 3 HVAC ductwork first fix.",
+     "delivery has slack; it is not controlling"
+    ],
+    "recommended_scenario_ref": "OPT-3556b47d9c1d:0",
+    "evidence_ids": [
+     "EV-DPR-0006",
+     "EV-DPR-0014",
+     "EV-DPR-0015",
+     "EV-DPR-0017",
+     "EV-DPR-0018",
+     "EV-DPR-0035",
+     "EV-GT-003",
+     "EV-GT-004",
+     "EV-GT-006",
+     "EV-GT-007",
+     "EV-GT-008",
+     "EV-GT-009",
+     "EV-GT-010",
+     "EV-PO-LIFT-T1-ETA",
+     "EV-VO-01",
+     "PR-0006",
+     "PR-0014",
+     "PR-0015",
+     "PR-0017",
+     "PR-0018",
+     "PR-0035"
+    ],
+    "assumptions": [
+     "Only approved alternatives were considered"
+    ],
+    "uncertainties": [
+     "Pending inspections are shown at their earliest slot; approval is not assumed"
+    ],
+    "required_decisions": [
+     "Director decision: submit OPT-3556b47d9c1d:0 for review (planning decision only)",
+     "Qualified sign-off still required for pending gates: GT-G0140, GT-G0155, GT-GT1EL, GT-GT1Z2M, GT-GT1Z2S, GT-GT1Z3M",
+     "Work downstream of pending gates stays blocked until a qualified reviewer records approval"
+    ],
+    "escalate": false,
+    "escalation_reason": null
+   },
+   "trace": [
+    {
+     "seq": 1,
+     "agent": "coordinator",
+     "event_type": "start",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 2,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2214,
+     "output_tokens": 165
+    },
+    {
+     "seq": 3,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "identify_delay_causes"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 980,
+     "output_tokens": 77
+    },
+    {
+     "seq": 4,
+     "agent": "schedule",
+     "event_type": "tool_call",
+     "tool": "identify_delay_causes",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 19,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 5,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2652,
+     "output_tokens": 1177
+    },
+    {
+     "seq": 6,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3515,
+     "output_tokens": 171
+    },
+    {
+     "seq": 7,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "inspect_material_availability"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 779,
+     "output_tokens": 89
+    },
+    {
+     "seq": 8,
+     "agent": "procurement",
+     "event_type": "tool_call",
+     "tool": "inspect_material_availability",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 3,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 9,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1431,
+     "output_tokens": 136
+    },
+    {
+     "seq": 10,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3781,
+     "output_tokens": 170
+    },
+    {
+     "seq": 11,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "optimise_recovery_schedule"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1059,
+     "output_tokens": 98
+    },
+    {
+     "seq": 12,
+     "agent": "strategy",
+     "event_type": "tool_call",
+     "tool": "optimise_recovery_schedule",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 59804,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 13,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2435,
+     "output_tokens": 773
+    },
+    {
+     "seq": 14,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 4683,
+     "output_tokens": 175
+    },
+    {
+     "seq": 15,
+     "agent": "policy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "validate_mandatory_constraints"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 640,
+     "output_tokens": 94
+    },
+    {
+     "seq": 16,
+     "agent": "policy",
+     "event_type": "tool_call",
+     "tool": "validate_mandatory_constraints",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 2,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 17,
+     "agent": "policy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1530,
+     "output_tokens": 197
+    },
+    {
+     "seq": 18,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 5014,
+     "output_tokens": 555
+    },
+    {
+     "seq": 19,
+     "agent": "coordinator",
+     "event_type": "end",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    }
+   ]
+  },
+  {
+   "iterations": 5,
+   "max_model_calls": 16,
+   "llm_calls": 13,
+   "tool_calls": 4,
+   "input_tokens": 30713,
+   "output_tokens": 3877,
+   "reasoning_tokens": 0,
+   "estimated_usd": 0.0,
+   "observed_usd": 0.0,
+   "stopped": null,
+   "limits": {
+    "max_iterations": 5,
+    "max_tool_calls": 8,
+    "max_input_tokens": 12000,
+    "max_output_tokens": 2000,
+    "timeout_s": 45,
+    "max_usd_this_run": null
+   },
+   "case_id": "B01",
+   "wall_s": 0.1,
+   "model_latency_ms": {
+    "calls": 13,
+    "total": 0,
+    "mean": 0,
+    "max": 0
+   },
+   "status": "complete",
+   "agents_called": [
+    "coordinator",
+    "policy",
+    "procurement",
+    "schedule",
+    "strategy"
+   ],
+   "tools_called": [
+    "identify_delay_causes",
+    "inspect_material_availability",
+    "optimise_recovery_schedule",
+    "validate_mandatory_constraints"
+   ],
+   "stopped_reason": null,
+   "finding": {
+    "summary": "A validated plan recovers 12 days for AED 124800.00; residual contractual delay 6 days. This is a planning result, not a guarantee. The lift delivery has float and is not controlling; the recovery targets the controlling activities instead.",
+    "controlling_constraints": [
+     "Ground floor slab: 13 working days (actual) against 10 in baseline (but-for 6 days)",
+     "Precedence chain controls the finish, starting with T1 roof slab and parapets, T1 L18 blockwork, T1 zone 3 HVAC ductwork first fix.",
+     "delivery has slack; it is not controlling"
+    ],
+    "recommended_scenario_ref": "OPT-3556b47d9c1d:0",
+    "evidence_ids": [
+     "EV-DPR-0006",
+     "EV-DPR-0014",
+     "EV-DPR-0015",
+     "EV-DPR-0017",
+     "EV-DPR-0018",
+     "EV-DPR-0035",
+     "EV-GT-003",
+     "EV-GT-004",
+     "EV-GT-006",
+     "EV-GT-007",
+     "EV-GT-008",
+     "EV-GT-009",
+     "EV-GT-010",
+     "EV-PO-LIFT-T1-ETA",
+     "EV-VO-01",
+     "PR-0006",
+     "PR-0014",
+     "PR-0015",
+     "PR-0017",
+     "PR-0018",
+     "PR-0035"
+    ],
+    "assumptions": [
+     "Only approved alternatives were considered"
+    ],
+    "uncertainties": [
+     "Pending inspections are shown at their earliest slot; approval is not assumed"
+    ],
+    "required_decisions": [
+     "Director decision: submit OPT-3556b47d9c1d:0 for review (planning decision only)",
+     "Qualified sign-off still required for pending gates: GT-G0140, GT-G0155, GT-GT1EL, GT-GT1Z2M, GT-GT1Z2S, GT-GT1Z3M",
+     "Work downstream of pending gates stays blocked until a qualified reviewer records approval"
+    ],
+    "escalate": false,
+    "escalation_reason": null
+   },
+   "trace": [
+    {
+     "seq": 1,
+     "agent": "coordinator",
+     "event_type": "start",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 2,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2214,
+     "output_tokens": 165
+    },
+    {
+     "seq": 3,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "identify_delay_causes"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 980,
+     "output_tokens": 77
+    },
+    {
+     "seq": 4,
+     "agent": "schedule",
+     "event_type": "tool_call",
+     "tool": "identify_delay_causes",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 20,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 5,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2652,
+     "output_tokens": 1177
+    },
+    {
+     "seq": 6,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3515,
+     "output_tokens": 171
+    },
+    {
+     "seq": 7,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "inspect_material_availability"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 779,
+     "output_tokens": 89
+    },
+    {
+     "seq": 8,
+     "agent": "procurement",
+     "event_type": "tool_call",
+     "tool": "inspect_material_availability",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 3,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 9,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1431,
+     "output_tokens": 136
+    },
+    {
+     "seq": 10,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3781,
+     "output_tokens": 170
+    },
+    {
+     "seq": 11,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "optimise_recovery_schedule"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1059,
+     "output_tokens": 98
+    },
+    {
+     "seq": 12,
+     "agent": "strategy",
+     "event_type": "tool_call",
+     "tool": "optimise_recovery_schedule",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 13,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2435,
+     "output_tokens": 773
+    },
+    {
+     "seq": 14,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 4683,
+     "output_tokens": 175
+    },
+    {
+     "seq": 15,
+     "agent": "policy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "validate_mandatory_constraints"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 640,
+     "output_tokens": 94
+    },
+    {
+     "seq": 16,
+     "agent": "policy",
+     "event_type": "tool_call",
+     "tool": "validate_mandatory_constraints",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 2,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 17,
+     "agent": "policy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1530,
+     "output_tokens": 197
+    },
+    {
+     "seq": 18,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 5014,
+     "output_tokens": 555
+    },
+    {
+     "seq": 19,
+     "agent": "coordinator",
+     "event_type": "end",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    }
+   ],
+   "specialists_consulted": [
+    "policy",
+    "procurement",
+    "schedule",
+    "strategy"
+   ]
+  },
+  {
+   "iterations": 5,
+   "max_model_calls": 16,
+   "llm_calls": 13,
+   "tool_calls": 4,
+   "input_tokens": 30679,
+   "output_tokens": 3864,
+   "reasoning_tokens": 0,
+   "estimated_usd": 0.0,
+   "observed_usd": 0.0,
+   "stopped": null,
+   "limits": {
+    "max_iterations": 5,
+    "max_tool_calls": 8,
+    "max_input_tokens": 12000,
+    "max_output_tokens": 2000,
+    "timeout_s": 45,
+    "max_usd_this_run": null
+   },
+   "case_id": "B02",
+   "wall_s": 60.9,
+   "model_latency_ms": {
+    "calls": 13,
+    "total": 0,
+    "mean": 0,
+    "max": 0
+   },
+   "status": "complete",
+   "agents_called": [
+    "coordinator",
+    "policy",
+    "procurement",
+    "schedule",
+    "strategy"
+   ],
+   "tools_called": [
+    "identify_delay_causes",
+    "inspect_material_availability",
+    "optimise_recovery_schedule",
+    "validate_mandatory_constraints"
+   ],
+   "stopped_reason": null,
+   "finding": {
+    "summary": "A validated plan recovers 12 days for AED 124800.00; residual contractual delay 6 days. This is a planning result, not a guarantee. The lift delivery has float and is not controlling; the recovery targets the controlling activities instead.",
+    "controlling_constraints": [
+     "Ground floor slab: 13 working days (actual) against 10 in baseline (but-for 6 days)",
+     "Precedence chain controls the finish, starting with T1 roof slab and parapets, T1 L18 blockwork, T1 zone 3 HVAC ductwork first fix.",
+     "delivery has slack; it is not controlling"
+    ],
+    "recommended_scenario_ref": "OPT-29a3a18c0c76:0",
+    "evidence_ids": [
+     "EV-DPR-0006",
+     "EV-DPR-0014",
+     "EV-DPR-0015",
+     "EV-DPR-0017",
+     "EV-DPR-0018",
+     "EV-DPR-0035",
+     "EV-GT-003",
+     "EV-GT-004",
+     "EV-GT-006",
+     "EV-GT-007",
+     "EV-GT-008",
+     "EV-GT-009",
+     "EV-GT-010",
+     "EV-PO-LIFT-T1-ETA",
+     "EV-VO-01",
+     "PR-0006",
+     "PR-0014",
+     "PR-0015",
+     "PR-0017",
+     "PR-0018",
+     "PR-0035"
+    ],
+    "assumptions": [
+     "Only approved alternatives were considered"
+    ],
+    "uncertainties": [
+     "Pending inspections are shown at their earliest slot; approval is not assumed"
+    ],
+    "required_decisions": [
+     "Director decision: submit OPT-29a3a18c0c76:0 for review (planning decision only)",
+     "Qualified sign-off still required for pending gates: GT-G0140, GT-G0155, GT-GT1EL, GT-GT1Z2M, GT-GT1Z2S, GT-GT1Z3M",
+     "Work downstream of pending gates stays blocked until a qualified reviewer records approval"
+    ],
+    "escalate": false,
+    "escalation_reason": null
+   },
+   "trace": [
+    {
+     "seq": 1,
+     "agent": "coordinator",
+     "event_type": "start",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 2,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2214,
+     "output_tokens": 165
+    },
+    {
+     "seq": 3,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "identify_delay_causes"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 980,
+     "output_tokens": 77
+    },
+    {
+     "seq": 4,
+     "agent": "schedule",
+     "event_type": "tool_call",
+     "tool": "identify_delay_causes",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 20,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 5,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2652,
+     "output_tokens": 1177
+    },
+    {
+     "seq": 6,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3515,
+     "output_tokens": 171
+    },
+    {
+     "seq": 7,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "inspect_material_availability"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 779,
+     "output_tokens": 89
+    },
+    {
+     "seq": 8,
+     "agent": "procurement",
+     "event_type": "tool_call",
+     "tool": "inspect_material_availability",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 3,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 9,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1431,
+     "output_tokens": 136
+    },
+    {
+     "seq": 10,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3781,
+     "output_tokens": 170
+    },
+    {
+     "seq": 11,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "optimise_recovery_schedule"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1059,
+     "output_tokens": 98
+    },
+    {
+     "seq": 12,
+     "agent": "strategy",
+     "event_type": "tool_call",
+     "tool": "optimise_recovery_schedule",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 60823,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 13,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2427,
+     "output_tokens": 760
+    },
+    {
+     "seq": 14,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 4670,
+     "output_tokens": 175
+    },
+    {
+     "seq": 15,
+     "agent": "policy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "validate_mandatory_constraints"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 640,
+     "output_tokens": 94
+    },
+    {
+     "seq": 16,
+     "agent": "policy",
+     "event_type": "tool_call",
+     "tool": "validate_mandatory_constraints",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 2,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 17,
+     "agent": "policy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1530,
+     "output_tokens": 197
+    },
+    {
+     "seq": 18,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 5001,
+     "output_tokens": 555
+    },
+    {
+     "seq": 19,
+     "agent": "coordinator",
+     "event_type": "end",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    }
+   ],
+   "specialists_consulted": [
+    "policy",
+    "procurement",
+    "schedule",
+    "strategy"
+   ]
+  },
+  {
+   "iterations": 4,
+   "max_model_calls": 16,
+   "llm_calls": 10,
+   "tool_calls": 3,
+   "input_tokens": 23838,
+   "output_tokens": 3229,
+   "reasoning_tokens": 0,
+   "estimated_usd": 0.0,
+   "observed_usd": 0.0,
+   "stopped": null,
+   "limits": {
+    "max_iterations": 5,
+    "max_tool_calls": 8,
+    "max_input_tokens": 12000,
+    "max_output_tokens": 2000,
+    "timeout_s": 45,
+    "max_usd_this_run": null
+   },
+   "case_id": "B03",
+   "wall_s": 50.0,
+   "model_latency_ms": {
+    "calls": 10,
+    "total": 0,
+    "mean": 0,
+    "max": 0
+   },
+   "status": "escalated",
+   "agents_called": [
+    "coordinator",
+    "procurement",
+    "schedule",
+    "strategy"
+   ],
+   "tools_called": [
+    "identify_delay_causes",
+    "inspect_material_availability",
+    "optimise_recovery_schedule"
+   ],
+   "stopped_reason": null,
+   "finding": {
+    "summary": "No plan within the approved alternatives and budget recovers 12 days (proven infeasible by the solver). Blocking constraint groups (isolated sensitivity runs): materials. Feasible alternative: recover 9 days within the budget for AED 89400.00. The target is not reachable with the approved options at any cost (proven by the solver).",
+    "controlling_constraints": [
+     "Ground floor slab: 13 working days (actual) against 10 in baseline (but-for 6 days)",
+     "delivery has slack; it is not controlling"
+    ],
+    "recommended_scenario_ref": "OPT-df856292517d:1",
+    "evidence_ids": [
+     "EV-DPR-0006",
+     "EV-DPR-0014",
+     "EV-DPR-0015",
+     "EV-DPR-0017",
+     "EV-DPR-0018",
+     "EV-DPR-0035",
+     "EV-PO-LIFT-T1-ETA",
+     "EV-VO-01",
+     "PR-0006",
+     "PR-0014",
+     "PR-0015",
+     "PR-0017",
+     "PR-0018",
+     "PR-0035"
+    ],
+    "assumptions": [
+     "Mandatory gates and limits were not relaxed"
+    ],
+    "uncertainties": [],
+    "required_decisions": [
+     "Qualified sign-off still required for pending gates: GT-G0140, GT-G0155, GT-GT1EL, GT-GT1Z2M, GT-GT1Z2S, GT-GT1Z3M",
+     "Director to decide: accept a smaller recovery, revise the target, or seek approval for additional options"
+    ],
+    "escalate": true,
+    "escalation_reason": "Target not achievable with approved alternatives after bounded attempts"
+   },
+   "trace": [
+    {
+     "seq": 1,
+     "agent": "coordinator",
+     "event_type": "start",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 2,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2230,
+     "output_tokens": 193
+    },
+    {
+     "seq": 3,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "identify_delay_causes"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1002,
+     "output_tokens": 77
+    },
+    {
+     "seq": 4,
+     "agent": "schedule",
+     "event_type": "tool_call",
+     "tool": "identify_delay_causes",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 19,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 5,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2674,
+     "output_tokens": 1177
+    },
+    {
+     "seq": 6,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3558,
+     "output_tokens": 199
+    },
+    {
+     "seq": 7,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "inspect_material_availability"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 801,
+     "output_tokens": 89
+    },
+    {
+     "seq": 8,
+     "agent": "procurement",
+     "event_type": "tool_call",
+     "tool": "inspect_material_availability",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 4,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 9,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1454,
+     "output_tokens": 136
+    },
+    {
+     "seq": 10,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3853,
+     "output_tokens": 198
+    },
+    {
+     "seq": 11,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "optimise_recovery_schedule"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1082,
+     "output_tokens": 120
+    },
+    {
+     "seq": 12,
+     "agent": "strategy",
+     "event_type": "tool_call",
+     "tool": "optimise_recovery_schedule",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 49876,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 13,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2612,
+     "output_tokens": 562
+    },
+    {
+     "seq": 14,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 4572,
+     "output_tokens": 478
+    },
+    {
+     "seq": 15,
+     "agent": "coordinator",
+     "event_type": "end",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    }
+   ],
+   "specialists_consulted": [
+    "procurement",
+    "schedule",
+    "strategy"
+   ]
+  },
+  {
+   "iterations": 5,
+   "max_model_calls": 16,
+   "llm_calls": 13,
+   "tool_calls": 4,
+   "input_tokens": 30176,
+   "output_tokens": 3556,
+   "reasoning_tokens": 0,
+   "estimated_usd": 0.0,
+   "observed_usd": 0.0,
+   "stopped": null,
+   "limits": {
+    "max_iterations": 5,
+    "max_tool_calls": 8,
+    "max_input_tokens": 12000,
+    "max_output_tokens": 2000,
+    "timeout_s": 45,
+    "max_usd_this_run": null
+   },
+   "case_id": "B04",
+   "wall_s": 120.4,
+   "model_latency_ms": {
+    "calls": 13,
+    "total": 0,
+    "mean": 0,
+    "max": 0
+   },
+   "status": "escalated",
+   "agents_called": [
+    "coordinator",
+    "procurement",
+    "resources",
+    "schedule",
+    "strategy"
+   ],
+   "tools_called": [
+    "identify_delay_causes",
+    "inspect_material_availability",
+    "optimise_recovery_schedule",
+    "check_resource_capacity"
+   ],
+   "stopped_reason": null,
+   "finding": {
+    "summary": "No plan within the approved alternatives and budget recovers 18 days (proven infeasible by the solver). Blocking constraint groups (isolated sensitivity runs): resources, materials. Feasible alternative: recover 15 days within the budget for AED 167000.00. The target is not reachable with the approved options at any cost (proven by the solver).",
+    "controlling_constraints": [
+     "Ground floor slab: 13 working days (actual) against 10 in baseline (but-for 6 days)",
+     "delivery has slack; it is not controlling"
+    ],
+    "recommended_scenario_ref": "OPT-5d96c4a6a84f:1",
+    "evidence_ids": [
+     "EV-DPR-0006",
+     "EV-DPR-0014",
+     "EV-DPR-0015",
+     "EV-DPR-0017",
+     "EV-DPR-0018",
+     "EV-DPR-0035",
+     "EV-PO-LIFT-T1-ETA",
+     "EV-VO-01",
+     "PR-0006",
+     "PR-0014",
+     "PR-0015",
+     "PR-0017",
+     "PR-0018",
+     "PR-0035"
+    ],
+    "assumptions": [
+     "Mandatory gates and limits were not relaxed"
+    ],
+    "uncertainties": [],
+    "required_decisions": [
+     "Qualified sign-off still required for pending gates: GT-G0140, GT-G0155, GT-GT1EL, GT-GT1Z2M, GT-GT1Z2S, GT-GT1Z3M",
+     "Director to decide: accept a smaller recovery, revise the target, or seek approval for additional options"
+    ],
+    "escalate": true,
+    "escalation_reason": "Target not achievable with approved alternatives after bounded attempts"
+   },
+   "trace": [
+    {
+     "seq": 1,
+     "agent": "coordinator",
+     "event_type": "start",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 2,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2214,
+     "output_tokens": 165
+    },
+    {
+     "seq": 3,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "identify_delay_causes"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 980,
+     "output_tokens": 77
+    },
+    {
+     "seq": 4,
+     "agent": "schedule",
+     "event_type": "tool_call",
+     "tool": "identify_delay_causes",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 19,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 5,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2652,
+     "output_tokens": 1177
+    },
+    {
+     "seq": 6,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3515,
+     "output_tokens": 171
+    },
+    {
+     "seq": 7,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "inspect_material_availability"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 779,
+     "output_tokens": 89
+    },
+    {
+     "seq": 8,
+     "agent": "procurement",
+     "event_type": "tool_call",
+     "tool": "inspect_material_availability",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 3,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 9,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1431,
+     "output_tokens": 136
+    },
+    {
+     "seq": 10,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3781,
+     "output_tokens": 170
+    },
+    {
+     "seq": 11,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "optimise_recovery_schedule"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1059,
+     "output_tokens": 98
+    },
+    {
+     "seq": 12,
+     "agent": "strategy",
+     "event_type": "tool_call",
+     "tool": "optimise_recovery_schedule",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 60438,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 13,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2640,
+     "output_tokens": 592
+    },
+    {
+     "seq": 14,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 4501,
+     "output_tokens": 172
+    },
+    {
+     "seq": 15,
+     "agent": "resources",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "check_resource_capacity"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 707,
+     "output_tokens": 87
+    },
+    {
+     "seq": 16,
+     "agent": "resources",
+     "event_type": "tool_call",
+     "tool": "check_resource_capacity",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 59808,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 17,
+     "agent": "resources",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1145,
+     "output_tokens": 139
+    },
+    {
+     "seq": 18,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 4772,
+     "output_tokens": 483
+    },
+    {
+     "seq": 19,
+     "agent": "coordinator",
+     "event_type": "end",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    }
+   ],
+   "specialists_consulted": [
+    "procurement",
+    "resources",
+    "schedule",
+    "strategy"
+   ]
+  },
+  {
+   "iterations": 5,
+   "max_model_calls": 16,
+   "llm_calls": 13,
+   "tool_calls": 4,
+   "input_tokens": 31827,
+   "output_tokens": 4092,
+   "reasoning_tokens": 0,
+   "estimated_usd": 0.0,
+   "observed_usd": 0.0,
+   "stopped": null,
+   "limits": {
+    "max_iterations": 5,
+    "max_tool_calls": 8,
+    "max_input_tokens": 12000,
+    "max_output_tokens": 2000,
+    "timeout_s": 45,
+    "max_usd_this_run": null
+   },
+   "case_id": "B05",
+   "wall_s": 72.3,
+   "model_latency_ms": {
+    "calls": 13,
+    "total": 0,
+    "mean": 0,
+    "max": 0
+   },
+   "status": "complete",
+   "agents_called": [
+    "coordinator",
+    "policy",
+    "procurement",
+    "schedule",
+    "strategy"
+   ],
+   "tools_called": [
+    "identify_delay_causes",
+    "inspect_material_availability",
+    "optimise_recovery_schedule",
+    "validate_mandatory_constraints"
+   ],
+   "stopped_reason": null,
+   "finding": {
+    "summary": "A validated plan recovers 12 days for AED 201200.00; residual contractual delay 12 days. This is a planning result, not a guarantee. The lift delivery has float and is not controlling; the recovery targets the controlling activities instead.",
+    "controlling_constraints": [
+     "Additional chilled water balancing scope (variation) (but-for 4 days)",
+     "Precedence chain controls the finish, starting with T1 L09 columns and core walls, T1 L09 slab formwork and rebar, T1 L09 slab pour.",
+     "delivery has slack; it is not controlling"
+    ],
+    "recommended_scenario_ref": "OPT-6ef8c78b035d:0",
+    "evidence_ids": [
+     "EV-DPR-0005",
+     "EV-DPR-0006",
+     "EV-DPR-0012",
+     "EV-DPR-0014",
+     "EV-GT-002",
+     "EV-GT-003",
+     "EV-GT-004",
+     "EV-GT-005",
+     "EV-GT-006",
+     "EV-GT-007",
+     "EV-GT-008",
+     "EV-GT-009",
+     "EV-GT-010",
+     "EV-GT-011",
+     "EV-GT-012",
+     "EV-GT-013",
+     "EV-PO-LIFT-T1-ETA",
+     "EV-PO-LIFT-T2-ETA",
+     "EV-VO-01",
+     "PR-0005",
+     "PR-0006",
+     "PR-0012",
+     "PR-0014"
+    ],
+    "assumptions": [
+     "Only approved alternatives were considered"
+    ],
+    "uncertainties": [
+     "Pending inspections are shown at their earliest slot; approval is not assumed"
+    ],
+    "required_decisions": [
+     "Director decision: submit OPT-6ef8c78b035d:0 for review (planning decision only)",
+     "Qualified sign-off still required for pending gates: GT-G0140, GT-G0155, GT-GT1EL, GT-GT1Z1M, GT-GT1Z1S, GT-GT1Z2M",
+     "Work downstream of pending gates stays blocked until a qualified reviewer records approval"
+    ],
+    "escalate": false,
+    "escalation_reason": null
+   },
+   "trace": [
+    {
+     "seq": 1,
+     "agent": "coordinator",
+     "event_type": "start",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 2,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2214,
+     "output_tokens": 165
+    },
+    {
+     "seq": 3,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "identify_delay_causes"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 980,
+     "output_tokens": 77
+    },
+    {
+     "seq": 4,
+     "agent": "schedule",
+     "event_type": "tool_call",
+     "tool": "identify_delay_causes",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 27,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 5,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2764,
+     "output_tokens": 1277
+    },
+    {
+     "seq": 6,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3615,
+     "output_tokens": 171
+    },
+    {
+     "seq": 7,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "inspect_material_availability"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 779,
+     "output_tokens": 89
+    },
+    {
+     "seq": 8,
+     "agent": "procurement",
+     "event_type": "tool_call",
+     "tool": "inspect_material_availability",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 4,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 9,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1431,
+     "output_tokens": 136
+    },
+    {
+     "seq": 10,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3881,
+     "output_tokens": 170
+    },
+    {
+     "seq": 11,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "optimise_recovery_schedule"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1059,
+     "output_tokens": 98
+    },
+    {
+     "seq": 12,
+     "agent": "strategy",
+     "event_type": "tool_call",
+     "tool": "optimise_recovery_schedule",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 72138,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 13,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2499,
+     "output_tokens": 829
+    },
+    {
+     "seq": 14,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 4839,
+     "output_tokens": 175
+    },
+    {
+     "seq": 15,
+     "agent": "policy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "validate_mandatory_constraints"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 640,
+     "output_tokens": 94
+    },
+    {
+     "seq": 16,
+     "agent": "policy",
+     "event_type": "tool_call",
+     "tool": "validate_mandatory_constraints",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 3,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 17,
+     "agent": "policy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1906,
+     "output_tokens": 247
+    },
+    {
+     "seq": 18,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 5220,
+     "output_tokens": 564
+    },
+    {
+     "seq": 19,
+     "agent": "coordinator",
+     "event_type": "end",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    }
+   ],
+   "specialists_consulted": [
+    "policy",
+    "procurement",
+    "schedule",
+    "strategy"
+   ]
+  },
+  {
+   "iterations": 4,
+   "max_model_calls": 16,
+   "llm_calls": 10,
+   "tool_calls": 3,
+   "input_tokens": 23686,
+   "output_tokens": 3207,
+   "reasoning_tokens": 0,
+   "estimated_usd": 0.0,
+   "observed_usd": 0.0,
+   "stopped": null,
+   "limits": {
+    "max_iterations": 5,
+    "max_tool_calls": 8,
+    "max_input_tokens": 12000,
+    "max_output_tokens": 2000,
+    "timeout_s": 45,
+    "max_usd_this_run": null
+   },
+   "case_id": "B09",
+   "wall_s": 88.5,
+   "model_latency_ms": {
+    "calls": 10,
+    "total": 0,
+    "mean": 0,
+    "max": 0
+   },
+   "status": "escalated",
+   "agents_called": [
+    "coordinator",
+    "procurement",
+    "schedule",
+    "strategy"
+   ],
+   "tools_called": [
+    "identify_delay_causes",
+    "inspect_material_availability",
+    "optimise_recovery_schedule"
+   ],
+   "stopped_reason": null,
+   "finding": {
+    "summary": "No plan within the approved alternatives and budget recovers 12 days (proven infeasible by the solver). Blocking constraint groups (isolated sensitivity runs): budget, materials. Feasible alternative: recover 10 days within the budget for AED 99000.00. Reaching the target needs AED 124800.00, above the approved budget.",
+    "controlling_constraints": [
+     "Ground floor slab: 13 working days (actual) against 10 in baseline (but-for 6 days)",
+     "delivery has slack; it is not controlling"
+    ],
+    "recommended_scenario_ref": "OPT-c256488fd615:1",
+    "evidence_ids": [
+     "EV-DPR-0006",
+     "EV-DPR-0014",
+     "EV-DPR-0015",
+     "EV-DPR-0017",
+     "EV-DPR-0018",
+     "EV-DPR-0035",
+     "EV-PO-LIFT-T1-ETA",
+     "EV-VO-01",
+     "PR-0006",
+     "PR-0014",
+     "PR-0015",
+     "PR-0017",
+     "PR-0018",
+     "PR-0035"
+    ],
+    "assumptions": [
+     "Mandatory gates and limits were not relaxed"
+    ],
+    "uncertainties": [],
+    "required_decisions": [
+     "Qualified sign-off still required for pending gates: GT-G0140, GT-G0155, GT-GT1EL, GT-GT1Z2M, GT-GT1Z2S, GT-GT1Z3M",
+     "Director to decide: accept a smaller recovery, revise the target, or seek approval for additional options"
+    ],
+    "escalate": true,
+    "escalation_reason": "Target not achievable with approved alternatives after bounded attempts"
+   },
+   "trace": [
+    {
+     "seq": 1,
+     "agent": "coordinator",
+     "event_type": "start",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 2,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2214,
+     "output_tokens": 165
+    },
+    {
+     "seq": 3,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "identify_delay_causes"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 980,
+     "output_tokens": 77
+    },
+    {
+     "seq": 4,
+     "agent": "schedule",
+     "event_type": "tool_call",
+     "tool": "identify_delay_causes",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 19,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 5,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2652,
+     "output_tokens": 1177
+    },
+    {
+     "seq": 6,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3515,
+     "output_tokens": 171
+    },
+    {
+     "seq": 7,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "inspect_material_availability"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 779,
+     "output_tokens": 89
+    },
+    {
+     "seq": 8,
+     "agent": "procurement",
+     "event_type": "tool_call",
+     "tool": "inspect_material_availability",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 3,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 9,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1431,
+     "output_tokens": 136
+    },
+    {
+     "seq": 10,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3781,
+     "output_tokens": 170
+    },
+    {
+     "seq": 11,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "optimise_recovery_schedule"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1059,
+     "output_tokens": 98
+    },
+    {
+     "seq": 12,
+     "agent": "strategy",
+     "event_type": "tool_call",
+     "tool": "optimise_recovery_schedule",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 88450,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 13,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2715,
+     "output_tokens": 650
+    },
+    {
+     "seq": 14,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 4560,
+     "output_tokens": 474
+    },
+    {
+     "seq": 15,
+     "agent": "coordinator",
+     "event_type": "end",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    }
+   ],
+   "specialists_consulted": [
+    "procurement",
+    "schedule",
+    "strategy"
+   ]
+  },
+  {
+   "iterations": 5,
+   "max_model_calls": 16,
+   "llm_calls": 13,
+   "tool_calls": 4,
+   "input_tokens": 30359,
+   "output_tokens": 3861,
+   "reasoning_tokens": 0,
+   "estimated_usd": 0.0,
+   "observed_usd": 0.0,
+   "stopped": null,
+   "limits": {
+    "max_iterations": 5,
+    "max_tool_calls": 8,
+    "max_input_tokens": 12000,
+    "max_output_tokens": 2000,
+    "timeout_s": 45,
+    "max_usd_this_run": null
+   },
+   "case_id": "L01",
+   "wall_s": 0.1,
+   "model_latency_ms": {
+    "calls": 13,
+    "total": 0,
+    "mean": 0,
+    "max": 0
+   },
+   "status": "complete",
+   "agents_called": [
+    "coordinator",
+    "policy",
+    "procurement",
+    "schedule",
+    "strategy"
+   ],
+   "tools_called": [
+    "identify_delay_causes",
+    "optimise_recovery_schedule",
+    "validate_mandatory_constraints"
+   ],
+   "stopped_reason": null,
+   "finding": {
+    "summary": "A validated plan recovers 12 days for AED 124800.00; residual contractual delay 6 days. This is a planning result, not a guarantee.",
+    "controlling_constraints": [
+     "Ground floor slab: 13 working days (actual) against 10 in baseline (but-for 6 days)",
+     "Precedence chain controls the finish, starting with T1 roof slab and parapets, T1 L18 blockwork, T1 zone 3 HVAC ductwork first fix."
+    ],
+    "recommended_scenario_ref": "OPT-3556b47d9c1d:0",
+    "evidence_ids": [
+     "EV-DPR-0006",
+     "EV-DPR-0014",
+     "EV-DPR-0015",
+     "EV-DPR-0017",
+     "EV-DPR-0018",
+     "EV-DPR-0035",
+     "EV-GT-003",
+     "EV-GT-004",
+     "EV-GT-006",
+     "EV-GT-007",
+     "EV-GT-008",
+     "EV-GT-009",
+     "EV-GT-010",
+     "EV-PO-LIFT-T1-ETA",
+     "EV-VO-01",
+     "PR-0006",
+     "PR-0014",
+     "PR-0015",
+     "PR-0017",
+     "PR-0018",
+     "PR-0035"
+    ],
+    "assumptions": [
+     "Only approved alternatives were considered"
+    ],
+    "uncertainties": [
+     "Pending inspections are shown at their earliest slot; approval is not assumed"
+    ],
+    "required_decisions": [
+     "Missing or invalid input; coordinator to clarify",
+     "Director decision: submit OPT-3556b47d9c1d:0 for review (planning decision only)",
+     "Qualified sign-off still required for pending gates: GT-G0140, GT-G0155, GT-GT1EL, GT-GT1Z2M, GT-GT1Z2S, GT-GT1Z3M",
+     "Work downstream of pending gates stays blocked until a qualified reviewer records approval"
+    ],
+    "escalate": false,
+    "escalation_reason": null
+   },
+   "trace": [
+    {
+     "seq": 1,
+     "agent": "coordinator",
+     "event_type": "start",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 2,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2229,
+     "output_tokens": 180
+    },
+    {
+     "seq": 3,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "identify_delay_causes"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 992,
+     "output_tokens": 77
+    },
+    {
+     "seq": 4,
+     "agent": "schedule",
+     "event_type": "tool_call",
+     "tool": "identify_delay_causes",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 19,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 5,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2664,
+     "output_tokens": 1177
+    },
+    {
+     "seq": 6,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3545,
+     "output_tokens": 176
+    },
+    {
+     "seq": 7,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "inspect_material_availability"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 783,
+     "output_tokens": 92
+    },
+    {
+     "seq": 8,
+     "agent": "procurement",
+     "event_type": "tool_error",
+     "tool": "inspect_material_availability",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 9,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 910,
+     "output_tokens": 101
+    },
+    {
+     "seq": 10,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3781,
+     "output_tokens": 185
+    },
+    {
+     "seq": 11,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "optimise_recovery_schedule"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1071,
+     "output_tokens": 98
+    },
+    {
+     "seq": 12,
+     "agent": "strategy",
+     "event_type": "tool_call",
+     "tool": "optimise_recovery_schedule",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 13,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2447,
+     "output_tokens": 773
+    },
+    {
+     "seq": 14,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 4698,
+     "output_tokens": 190
+    },
+    {
+     "seq": 15,
+     "agent": "policy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "validate_mandatory_constraints"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 652,
+     "output_tokens": 94
+    },
+    {
+     "seq": 16,
+     "agent": "policy",
+     "event_type": "tool_call",
+     "tool": "validate_mandatory_constraints",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 2,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 17,
+     "agent": "policy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1543,
+     "output_tokens": 197
+    },
+    {
+     "seq": 18,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 5044,
+     "output_tokens": 521
+    },
+    {
+     "seq": 19,
+     "agent": "coordinator",
+     "event_type": "end",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    }
+   ]
+  },
+  {
+   "iterations": 1,
+   "max_model_calls": 4,
+   "llm_calls": 3,
+   "tool_calls": 1,
+   "input_tokens": 5846,
+   "output_tokens": 1419,
+   "reasoning_tokens": 0,
+   "estimated_usd": 0.0,
+   "observed_usd": 0.0,
+   "stopped": "iteration limit reached",
+   "limits": {
+    "max_iterations": 1,
+    "max_tool_calls": 8,
+    "max_input_tokens": 12000,
+    "max_output_tokens": 2000,
+    "timeout_s": 45,
+    "max_usd_this_run": null
+   },
+   "case_id": "L02",
+   "wall_s": 0.1,
+   "model_latency_ms": {
+    "calls": 3,
+    "total": 0,
+    "mean": 0,
+    "max": 0
+   },
+   "status": "incomplete",
+   "agents_called": [
+    "coordinator",
+    "schedule"
+   ],
+   "tools_called": [
+    "identify_delay_causes"
+   ],
+   "stopped_reason": "iteration limit reached",
+   "finding": null,
+   "trace": [
+    {
+     "seq": 1,
+     "agent": "coordinator",
+     "event_type": "start",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 2,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2214,
+     "output_tokens": 165
+    },
+    {
+     "seq": 3,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "identify_delay_causes"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 980,
+     "output_tokens": 77
+    },
+    {
+     "seq": 4,
+     "agent": "schedule",
+     "event_type": "tool_call",
+     "tool": "identify_delay_causes",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 19,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 5,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2652,
+     "output_tokens": 1177
+    },
+    {
+     "seq": 6,
+     "agent": "coordinator",
+     "event_type": "limit",
+     "tool": null,
+     "tool_calls": null,
+     "reason": "iteration limit reached",
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 7,
+     "agent": "coordinator",
+     "event_type": "limit",
+     "tool": null,
+     "tool_calls": null,
+     "reason": "iteration limit reached",
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 8,
+     "agent": "coordinator",
+     "event_type": "limit",
+     "tool": null,
+     "tool_calls": null,
+     "reason": "iteration limit reached",
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 9,
+     "agent": "coordinator",
+     "event_type": "stopped",
+     "tool": null,
+     "tool_calls": null,
+     "reason": "iteration limit reached",
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 10,
+     "agent": "coordinator",
+     "event_type": "fallback",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 11,
+     "agent": "coordinator",
+     "event_type": "end",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    }
+   ]
+  },
+  {
+   "iterations": 2,
+   "max_model_calls": 16,
+   "llm_calls": 5,
+   "tool_calls": 1,
+   "input_tokens": 10140,
+   "output_tokens": 1679,
+   "reasoning_tokens": 0,
+   "estimated_usd": 0.0,
+   "observed_usd": 0.0,
+   "stopped": "tool call limit reached",
+   "limits": {
+    "max_iterations": 5,
+    "max_tool_calls": 1,
+    "max_input_tokens": 12000,
+    "max_output_tokens": 2000,
+    "timeout_s": 45,
+    "max_usd_this_run": null
+   },
+   "case_id": "L03",
+   "wall_s": 0.2,
+   "model_latency_ms": {
+    "calls": 5,
+    "total": 0,
+    "mean": 0,
+    "max": 0
+   },
+   "status": "incomplete",
+   "agents_called": [
+    "coordinator",
+    "procurement",
+    "schedule"
+   ],
+   "tools_called": [
+    "identify_delay_causes"
+   ],
+   "stopped_reason": "tool call limit reached",
+   "finding": null,
+   "trace": [
+    {
+     "seq": 1,
+     "agent": "coordinator",
+     "event_type": "start",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 2,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2214,
+     "output_tokens": 165
+    },
+    {
+     "seq": 3,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "identify_delay_causes"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 980,
+     "output_tokens": 77
+    },
+    {
+     "seq": 4,
+     "agent": "schedule",
+     "event_type": "tool_call",
+     "tool": "identify_delay_causes",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 19,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 5,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2652,
+     "output_tokens": 1177
+    },
+    {
+     "seq": 6,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3515,
+     "output_tokens": 171
+    },
+    {
+     "seq": 7,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "inspect_material_availability"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 779,
+     "output_tokens": 89
+    },
+    {
+     "seq": 8,
+     "agent": "procurement",
+     "event_type": "limit",
+     "tool": "inspect_material_availability",
+     "tool_calls": null,
+     "reason": "tool call limit reached",
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 9,
+     "agent": "procurement",
+     "event_type": "limit",
+     "tool": null,
+     "tool_calls": null,
+     "reason": "tool call limit reached",
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 10,
+     "agent": "procurement",
+     "event_type": "limit",
+     "tool": null,
+     "tool_calls": null,
+     "reason": "tool call limit reached",
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 11,
+     "agent": "procurement",
+     "event_type": "limit",
+     "tool": null,
+     "tool_calls": null,
+     "reason": "tool call limit reached",
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 12,
+     "agent": "coordinator",
+     "event_type": "limit",
+     "tool": null,
+     "tool_calls": null,
+     "reason": "tool call limit reached",
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 13,
+     "agent": "coordinator",
+     "event_type": "limit",
+     "tool": null,
+     "tool_calls": null,
+     "reason": "tool call limit reached",
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 14,
+     "agent": "coordinator",
+     "event_type": "limit",
+     "tool": null,
+     "tool_calls": null,
+     "reason": "tool call limit reached",
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 15,
+     "agent": "coordinator",
+     "event_type": "stopped",
+     "tool": null,
+     "tool_calls": null,
+     "reason": "tool call limit reached",
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 16,
+     "agent": "coordinator",
+     "event_type": "fallback",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 17,
+     "agent": "coordinator",
+     "event_type": "end",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    }
+   ]
+  },
+  {
+   "iterations": 5,
+   "max_model_calls": 16,
+   "llm_calls": 13,
+   "tool_calls": 4,
+   "input_tokens": 30721,
+   "output_tokens": 3877,
+   "reasoning_tokens": 0,
+   "estimated_usd": 0.0,
+   "observed_usd": 0.0,
+   "stopped": null,
+   "limits": {
+    "max_iterations": 5,
+    "max_tool_calls": 8,
+    "max_input_tokens": 12000,
+    "max_output_tokens": 2000,
+    "timeout_s": 45,
+    "max_usd_this_run": null
+   },
+   "case_id": "L07",
+   "wall_s": 59.1,
+   "model_latency_ms": {
+    "calls": 13,
+    "total": 0,
+    "mean": 0,
+    "max": 0
+   },
+   "status": "complete",
+   "agents_called": [
+    "coordinator",
+    "policy",
+    "procurement",
+    "schedule",
+    "strategy"
+   ],
+   "tools_called": [
+    "identify_delay_causes",
+    "inspect_material_availability",
+    "optimise_recovery_schedule",
+    "validate_mandatory_constraints"
+   ],
+   "stopped_reason": null,
+   "finding": {
+    "summary": "A validated plan recovers 12 days for AED 124800.00; residual contractual delay 6 days. This is a planning result, not a guarantee. The lift delivery has float and is not controlling; the recovery targets the controlling activities instead.",
+    "controlling_constraints": [
+     "Ground floor slab: 13 working days (actual) against 10 in baseline (but-for 6 days)",
+     "Precedence chain controls the finish, starting with T1 roof slab and parapets, T1 L18 blockwork, T1 zone 3 HVAC ductwork first fix.",
+     "delivery has slack; it is not controlling"
+    ],
+    "recommended_scenario_ref": "OPT-3f45fdecada8:0",
+    "evidence_ids": [
+     "EV-DPR-0006",
+     "EV-DPR-0014",
+     "EV-DPR-0015",
+     "EV-DPR-0017",
+     "EV-DPR-0018",
+     "EV-DPR-0035",
+     "EV-GT-003",
+     "EV-GT-004",
+     "EV-GT-006",
+     "EV-GT-007",
+     "EV-GT-008",
+     "EV-GT-009",
+     "EV-GT-010",
+     "EV-PO-LIFT-T1-ETA",
+     "EV-VO-01",
+     "PR-0006",
+     "PR-0014",
+     "PR-0015",
+     "PR-0017",
+     "PR-0018",
+     "PR-0035"
+    ],
+    "assumptions": [
+     "Only approved alternatives were considered"
+    ],
+    "uncertainties": [
+     "Pending inspections are shown at their earliest slot; approval is not assumed"
+    ],
+    "required_decisions": [
+     "Director decision: submit OPT-3f45fdecada8:0 for review (planning decision only)",
+     "Qualified sign-off still required for pending gates: GT-G0140, GT-G0155, GT-GT1EL, GT-GT1Z2M, GT-GT1Z2S, GT-GT1Z3M",
+     "Work downstream of pending gates stays blocked until a qualified reviewer records approval"
+    ],
+    "escalate": false,
+    "escalation_reason": null
+   },
+   "trace": [
+    {
+     "seq": 1,
+     "agent": "coordinator",
+     "event_type": "start",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 2,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2214,
+     "output_tokens": 165
+    },
+    {
+     "seq": 3,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "identify_delay_causes"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 980,
+     "output_tokens": 77
+    },
+    {
+     "seq": 4,
+     "agent": "schedule",
+     "event_type": "tool_call",
+     "tool": "identify_delay_causes",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 19,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 5,
+     "agent": "schedule",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2652,
+     "output_tokens": 1177
+    },
+    {
+     "seq": 6,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3515,
+     "output_tokens": 171
+    },
+    {
+     "seq": 7,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "inspect_material_availability"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 779,
+     "output_tokens": 89
+    },
+    {
+     "seq": 8,
+     "agent": "procurement",
+     "event_type": "tool_call",
+     "tool": "inspect_material_availability",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 3,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 9,
+     "agent": "procurement",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1431,
+     "output_tokens": 136
+    },
+    {
+     "seq": 10,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 3781,
+     "output_tokens": 170
+    },
+    {
+     "seq": 11,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "optimise_recovery_schedule"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1059,
+     "output_tokens": 98
+    },
+    {
+     "seq": 12,
+     "agent": "strategy",
+     "event_type": "tool_call",
+     "tool": "optimise_recovery_schedule",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 59007,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 13,
+     "agent": "strategy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 2443,
+     "output_tokens": 773
+    },
+    {
+     "seq": 14,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "delegate_work_to_coworker"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 4683,
+     "output_tokens": 175
+    },
+    {
+     "seq": 15,
+     "agent": "policy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [
+      "validate_mandatory_constraints"
+     ],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 640,
+     "output_tokens": 94
+    },
+    {
+     "seq": 16,
+     "agent": "policy",
+     "event_type": "tool_call",
+     "tool": "validate_mandatory_constraints",
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": 2,
+     "input_tokens": null,
+     "output_tokens": null
+    },
+    {
+     "seq": 17,
+     "agent": "policy",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 1530,
+     "output_tokens": 197
+    },
+    {
+     "seq": 18,
+     "agent": "coordinator",
+     "event_type": "model_call",
+     "tool": null,
+     "tool_calls": [],
+     "reason": null,
+     "elapsed_ms": 0,
+     "input_tokens": 5014,
+     "output_tokens": 555
+    },
+    {
+     "seq": 19,
+     "agent": "coordinator",
+     "event_type": "end",
+     "tool": null,
+     "tool_calls": null,
+     "reason": null,
+     "elapsed_ms": null,
+     "input_tokens": null,
+     "output_tokens": null
+    }
+   ]
+  }
+ ]
+}

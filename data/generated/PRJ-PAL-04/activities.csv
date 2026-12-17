@@ -1,0 +1,170 @@
+project_id,activity_id,wbs,name,kind,calendar_id,baseline_duration,duration,baseline_start,baseline_finish,trade,zone
+PRJ-PAL-04,A0000,1.0,Notice to proceed,milestone,CAL-SITE,0,0,2026-03-02,2026-03-02,management,
+PRJ-PAL-04,A0010,1.1,Site mobilisation and hoarding,task,CAL-SITE,12,12,2026-03-02,2026-03-14,general,
+PRJ-PAL-04,A0020,1.2,Piling works,task,CAL-SITE,35,35,2026-03-16,2026-04-24,piling,
+PRJ-PAL-04,A0030,1.3,Pile caps and raft foundation,task,CAL-SITE,27,27,2026-04-28,2026-05-28,structure,
+PRJ-PAL-04,A0040,1.4,Basement retaining walls,task,CAL-SITE,20,20,2026-06-01,2026-06-23,structure,
+PRJ-PAL-04,A0050,1.5,Ground floor slab,task,CAL-SITE,11,11,2026-06-24,2026-07-07,structure,
+PRJ-PAL-04,G0060,1.6,Foundation structural inspection,gate,CAL-AUTH,1,1,2026-07-08,2026-07-08,inspection,
+PRJ-PAL-04,ST1L01V,2.T1.1.1,T1 L01 columns and core walls,task,CAL-SITE,4,4,2026-07-09,2026-07-13,structure,Z1
+PRJ-PAL-04,ST1L01F,2.T1.1.2,T1 L01 slab formwork and rebar,task,CAL-SITE,5,5,2026-07-14,2026-07-18,structure,Z1
+PRJ-PAL-04,ST1L01P,2.T1.1.3,T1 L01 slab pour,task,CAL-SITE,1,1,2026-07-20,2026-07-20,structure,Z1
+PRJ-PAL-04,ST1L02V,2.T1.2.1,T1 L02 columns and core walls,task,CAL-SITE,4,4,2026-07-23,2026-07-27,structure,Z1
+PRJ-PAL-04,ST1L02F,2.T1.2.2,T1 L02 slab formwork and rebar,task,CAL-SITE,5,5,2026-07-28,2026-08-01,structure,Z1
+PRJ-PAL-04,ST1L02P,2.T1.2.3,T1 L02 slab pour,task,CAL-SITE,1,1,2026-08-03,2026-08-03,structure,Z1
+PRJ-PAL-04,ST1L03V,2.T1.3.1,T1 L03 columns and core walls,task,CAL-SITE,4,4,2026-08-06,2026-08-10,structure,Z1
+PRJ-PAL-04,ST1L03F,2.T1.3.2,T1 L03 slab formwork and rebar,task,CAL-SITE,5,5,2026-08-11,2026-08-15,structure,Z1
+PRJ-PAL-04,ST1L03P,2.T1.3.3,T1 L03 slab pour,task,CAL-SITE,1,1,2026-08-17,2026-08-17,structure,Z1
+PRJ-PAL-04,ST1L04V,2.T1.4.1,T1 L04 columns and core walls,task,CAL-SITE,4,4,2026-08-20,2026-08-24,structure,Z1
+PRJ-PAL-04,ST1L04F,2.T1.4.2,T1 L04 slab formwork and rebar,task,CAL-SITE,5,5,2026-08-25,2026-08-29,structure,Z1
+PRJ-PAL-04,ST1L04P,2.T1.4.3,T1 L04 slab pour,task,CAL-SITE,1,1,2026-08-31,2026-08-31,structure,Z1
+PRJ-PAL-04,ST1L05V,2.T1.5.1,T1 L05 columns and core walls,task,CAL-SITE,4,4,2026-09-03,2026-09-07,structure,Z1
+PRJ-PAL-04,ST1L05F,2.T1.5.2,T1 L05 slab formwork and rebar,task,CAL-SITE,5,5,2026-09-08,2026-09-12,structure,Z1
+PRJ-PAL-04,ST1L05P,2.T1.5.3,T1 L05 slab pour,task,CAL-SITE,1,1,2026-09-14,2026-09-14,structure,Z1
+PRJ-PAL-04,ST1L06V,2.T1.6.1,T1 L06 columns and core walls,task,CAL-SITE,4,4,2026-09-17,2026-09-21,structure,Z1
+PRJ-PAL-04,ST1L06F,2.T1.6.2,T1 L06 slab formwork and rebar,task,CAL-SITE,5,5,2026-09-22,2026-09-26,structure,Z1
+PRJ-PAL-04,ST1L06P,2.T1.6.3,T1 L06 slab pour,task,CAL-SITE,1,1,2026-09-28,2026-09-28,structure,Z1
+PRJ-PAL-04,ST1L07V,2.T1.7.1,T1 L07 columns and core walls,task,CAL-SITE,4,4,2026-10-01,2026-10-05,structure,Z1
+PRJ-PAL-04,ST1L07F,2.T1.7.2,T1 L07 slab formwork and rebar,task,CAL-SITE,5,5,2026-10-06,2026-10-10,structure,Z1
+PRJ-PAL-04,ST1L07P,2.T1.7.3,T1 L07 slab pour,task,CAL-SITE,1,1,2026-10-12,2026-10-12,structure,Z1
+PRJ-PAL-04,ST1L08V,2.T1.8.1,T1 L08 columns and core walls,task,CAL-SITE,4,4,2026-10-15,2026-10-19,structure,Z1
+PRJ-PAL-04,ST1L08F,2.T1.8.2,T1 L08 slab formwork and rebar,task,CAL-SITE,5,5,2026-10-20,2026-10-24,structure,Z1
+PRJ-PAL-04,ST1L08P,2.T1.8.3,T1 L08 slab pour,task,CAL-SITE,1,1,2026-10-26,2026-10-26,structure,Z1
+PRJ-PAL-04,ST1L09V,2.T1.9.1,T1 L09 columns and core walls,task,CAL-SITE,4,4,2026-10-29,2026-11-02,structure,Z2
+PRJ-PAL-04,ST1L09F,2.T1.9.2,T1 L09 slab formwork and rebar,task,CAL-SITE,5,5,2026-11-03,2026-11-07,structure,Z2
+PRJ-PAL-04,ST1L09P,2.T1.9.3,T1 L09 slab pour,task,CAL-SITE,1,1,2026-11-09,2026-11-09,structure,Z2
+PRJ-PAL-04,ST1L10V,2.T1.10.1,T1 L10 columns and core walls,task,CAL-SITE,4,4,2026-11-12,2026-11-16,structure,Z2
+PRJ-PAL-04,ST1L10F,2.T1.10.2,T1 L10 slab formwork and rebar,task,CAL-SITE,5,5,2026-11-17,2026-11-21,structure,Z2
+PRJ-PAL-04,ST1L10P,2.T1.10.3,T1 L10 slab pour,task,CAL-SITE,1,1,2026-11-23,2026-11-23,structure,Z2
+PRJ-PAL-04,ST1L11V,2.T1.11.1,T1 L11 columns and core walls,task,CAL-SITE,4,4,2026-11-26,2026-11-30,structure,Z2
+PRJ-PAL-04,ST1L11F,2.T1.11.2,T1 L11 slab formwork and rebar,task,CAL-SITE,5,5,2026-12-01,2026-12-05,structure,Z2
+PRJ-PAL-04,ST1L11P,2.T1.11.3,T1 L11 slab pour,task,CAL-SITE,1,1,2026-12-07,2026-12-07,structure,Z2
+PRJ-PAL-04,ST1L12V,2.T1.12.1,T1 L12 columns and core walls,task,CAL-SITE,4,4,2026-12-10,2026-12-14,structure,Z2
+PRJ-PAL-04,ST1L12F,2.T1.12.2,T1 L12 slab formwork and rebar,task,CAL-SITE,5,5,2026-12-15,2026-12-19,structure,Z2
+PRJ-PAL-04,ST1L12P,2.T1.12.3,T1 L12 slab pour,task,CAL-SITE,1,1,2026-12-21,2026-12-21,structure,Z2
+PRJ-PAL-04,ST1L13V,2.T1.13.1,T1 L13 columns and core walls,task,CAL-SITE,4,4,2026-12-24,2026-12-28,structure,Z2
+PRJ-PAL-04,ST1L13F,2.T1.13.2,T1 L13 slab formwork and rebar,task,CAL-SITE,5,5,2026-12-29,2027-01-02,structure,Z2
+PRJ-PAL-04,ST1L13P,2.T1.13.3,T1 L13 slab pour,task,CAL-SITE,1,1,2027-01-04,2027-01-04,structure,Z2
+PRJ-PAL-04,ST1L14V,2.T1.14.1,T1 L14 columns and core walls,task,CAL-SITE,4,4,2027-01-07,2027-01-11,structure,Z2
+PRJ-PAL-04,ST1L14F,2.T1.14.2,T1 L14 slab formwork and rebar,task,CAL-SITE,5,5,2027-01-12,2027-01-16,structure,Z2
+PRJ-PAL-04,ST1L14P,2.T1.14.3,T1 L14 slab pour,task,CAL-SITE,1,1,2027-01-18,2027-01-18,structure,Z2
+PRJ-PAL-04,ST1L15V,2.T1.15.1,T1 L15 columns and core walls,task,CAL-SITE,4,4,2027-01-21,2027-01-25,structure,Z2
+PRJ-PAL-04,ST1L15F,2.T1.15.2,T1 L15 slab formwork and rebar,task,CAL-SITE,5,5,2027-01-26,2027-01-30,structure,Z2
+PRJ-PAL-04,ST1L15P,2.T1.15.3,T1 L15 slab pour,task,CAL-SITE,1,1,2027-02-01,2027-02-01,structure,Z2
+PRJ-PAL-04,ST1L16V,2.T1.16.1,T1 L16 columns and core walls,task,CAL-SITE,4,4,2027-02-04,2027-02-08,structure,Z2
+PRJ-PAL-04,ST1L16F,2.T1.16.2,T1 L16 slab formwork and rebar,task,CAL-SITE,5,5,2027-02-09,2027-02-13,structure,Z2
+PRJ-PAL-04,ST1L16P,2.T1.16.3,T1 L16 slab pour,task,CAL-SITE,1,1,2027-02-15,2027-02-15,structure,Z2
+PRJ-PAL-04,ST1RF,2.T1.R,T1 roof slab and parapets,task,CAL-SITE,8,8,2027-02-18,2027-02-27,structure,Z2
+PRJ-PAL-04,GT1Z1S,3.T1.1,T1 zone 1 structural frame inspection,gate,CAL-AUTH,1,1,2026-10-30,2026-10-30,inspection,Z1
+PRJ-PAL-04,GT1Z2S,3.T1.2,T1 zone 2 structural frame inspection,gate,CAL-AUTH,1,1,2027-02-19,2027-02-19,inspection,Z2
+PRJ-PAL-04,BT1L01,4.T1.1,T1 L01 blockwork,task,CAL-SITE,5,5,2026-10-31,2026-11-05,masonry,Z1
+PRJ-PAL-04,BT1L02,4.T1.2,T1 L02 blockwork,task,CAL-SITE,6,6,2026-10-31,2026-11-06,masonry,Z1
+PRJ-PAL-04,BT1L03,4.T1.3,T1 L03 blockwork,task,CAL-SITE,6,6,2026-10-31,2026-11-06,masonry,Z1
+PRJ-PAL-04,BT1L04,4.T1.4,T1 L04 blockwork,task,CAL-SITE,7,7,2026-10-31,2026-11-07,masonry,Z1
+PRJ-PAL-04,BT1L05,4.T1.5,T1 L05 blockwork,task,CAL-SITE,6,6,2026-10-31,2026-11-06,masonry,Z1
+PRJ-PAL-04,BT1L06,4.T1.6,T1 L06 blockwork,task,CAL-SITE,6,6,2026-10-31,2026-11-06,masonry,Z1
+PRJ-PAL-04,BT1L07,4.T1.7,T1 L07 blockwork,task,CAL-SITE,6,6,2026-11-10,2026-11-16,masonry,Z1
+PRJ-PAL-04,BT1L08,4.T1.8,T1 L08 blockwork,task,CAL-SITE,5,5,2026-11-24,2026-11-28,masonry,Z1
+PRJ-PAL-04,BT1L09,4.T1.9,T1 L09 blockwork,task,CAL-SITE,5,5,2027-02-20,2027-02-26,masonry,Z2
+PRJ-PAL-04,BT1L10,4.T1.10,T1 L10 blockwork,task,CAL-SITE,5,5,2027-02-20,2027-02-26,masonry,Z2
+PRJ-PAL-04,BT1L11,4.T1.11,T1 L11 blockwork,task,CAL-SITE,6,6,2027-02-20,2027-02-27,masonry,Z2
+PRJ-PAL-04,BT1L12,4.T1.12,T1 L12 blockwork,task,CAL-SITE,6,6,2027-02-20,2027-02-27,masonry,Z2
+PRJ-PAL-04,BT1L13,4.T1.13,T1 L13 blockwork,task,CAL-SITE,7,7,2027-02-20,2027-03-01,masonry,Z2
+PRJ-PAL-04,BT1L14,4.T1.14,T1 L14 blockwork,task,CAL-SITE,5,5,2027-02-20,2027-02-26,masonry,Z2
+PRJ-PAL-04,BT1L15,4.T1.15,T1 L15 blockwork,task,CAL-SITE,7,7,2027-03-01,2027-03-08,masonry,Z2
+PRJ-PAL-04,BT1L16,4.T1.16,T1 L16 blockwork,task,CAL-SITE,7,7,2027-03-01,2027-03-08,masonry,Z2
+PRJ-PAL-04,FT1Z1,5.T1.1,T1 zone 1 facade panel installation,task,CAL-SITE,16,16,2026-10-28,2026-11-14,facade,Z1
+PRJ-PAL-04,FT1Z2,5.T1.2,T1 zone 2 facade panel installation,task,CAL-SITE,15,15,2027-03-01,2027-03-17,facade,Z2
+PRJ-PAL-04,MET1L01,6.T1.1.1,T1 L01 electrical first fix,task,CAL-SITE,5,5,2026-11-06,2026-11-11,electrical,Z1
+PRJ-PAL-04,MPT1L01,6.T1.1.2,T1 L01 plumbing first fix,task,CAL-SITE,5,5,2026-11-06,2026-11-11,plumbing,Z1
+PRJ-PAL-04,MET1L02,6.T1.2.1,T1 L02 electrical first fix,task,CAL-SITE,5,5,2026-11-07,2026-11-12,electrical,Z1
+PRJ-PAL-04,MPT1L02,6.T1.2.2,T1 L02 plumbing first fix,task,CAL-SITE,5,5,2026-11-07,2026-11-12,plumbing,Z1
+PRJ-PAL-04,MET1L03,6.T1.3.1,T1 L03 electrical first fix,task,CAL-SITE,4,4,2026-11-07,2026-11-11,electrical,Z1
+PRJ-PAL-04,MPT1L03,6.T1.3.2,T1 L03 plumbing first fix,task,CAL-SITE,5,5,2026-11-07,2026-11-12,plumbing,Z1
+PRJ-PAL-04,MET1L04,6.T1.4.1,T1 L04 electrical first fix,task,CAL-SITE,5,5,2026-11-09,2026-11-13,electrical,Z1
+PRJ-PAL-04,MPT1L04,6.T1.4.2,T1 L04 plumbing first fix,task,CAL-SITE,5,5,2026-11-09,2026-11-13,plumbing,Z1
+PRJ-PAL-04,MET1L05,6.T1.5.1,T1 L05 electrical first fix,task,CAL-SITE,6,6,2026-11-07,2026-11-13,electrical,Z1
+PRJ-PAL-04,MPT1L05,6.T1.5.2,T1 L05 plumbing first fix,task,CAL-SITE,5,5,2026-11-07,2026-11-12,plumbing,Z1
+PRJ-PAL-04,MET1L06,6.T1.6.1,T1 L06 electrical first fix,task,CAL-SITE,5,5,2026-11-07,2026-11-12,electrical,Z1
+PRJ-PAL-04,MPT1L06,6.T1.6.2,T1 L06 plumbing first fix,task,CAL-SITE,5,5,2026-11-07,2026-11-12,plumbing,Z1
+PRJ-PAL-04,MET1L07,6.T1.7.1,T1 L07 electrical first fix,task,CAL-SITE,6,6,2026-11-17,2026-11-23,electrical,Z1
+PRJ-PAL-04,MPT1L07,6.T1.7.2,T1 L07 plumbing first fix,task,CAL-SITE,6,6,2026-11-17,2026-11-23,plumbing,Z1
+PRJ-PAL-04,MET1L08,6.T1.8.1,T1 L08 electrical first fix,task,CAL-SITE,5,5,2026-11-30,2026-12-04,electrical,Z1
+PRJ-PAL-04,MPT1L08,6.T1.8.2,T1 L08 plumbing first fix,task,CAL-SITE,5,5,2026-11-30,2026-12-04,plumbing,Z1
+PRJ-PAL-04,MHT1Z1,6.T1.1.3,T1 zone 1 HVAC ductwork first fix,task,CAL-SITE,12,12,2026-11-30,2026-12-12,hvac,Z1
+PRJ-PAL-04,GT1Z1M,6.T1.1.4,T1 zone 1 MEP pre-closure inspection,gate,CAL-AUTH,1,1,2026-12-14,2026-12-14,inspection,Z1
+PRJ-PAL-04,CT1Z1,7.T1.1,T1 zone 1 ceiling closure,task,CAL-SITE,8,8,2026-12-15,2026-12-23,drylining,Z1
+PRJ-PAL-04,MET1L09,6.T1.9.1,T1 L09 electrical first fix,task,CAL-SITE,5,5,2027-02-27,2027-03-04,electrical,Z2
+PRJ-PAL-04,MPT1L09,6.T1.9.2,T1 L09 plumbing first fix,task,CAL-SITE,4,4,2027-02-27,2027-03-03,plumbing,Z2
+PRJ-PAL-04,MET1L10,6.T1.10.1,T1 L10 electrical first fix,task,CAL-SITE,5,5,2027-02-27,2027-03-04,electrical,Z2
+PRJ-PAL-04,MPT1L10,6.T1.10.2,T1 L10 plumbing first fix,task,CAL-SITE,5,5,2027-02-27,2027-03-04,plumbing,Z2
+PRJ-PAL-04,MET1L11,6.T1.11.1,T1 L11 electrical first fix,task,CAL-SITE,5,5,2027-03-01,2027-03-05,electrical,Z2
+PRJ-PAL-04,MPT1L11,6.T1.11.2,T1 L11 plumbing first fix,task,CAL-SITE,5,5,2027-03-01,2027-03-05,plumbing,Z2
+PRJ-PAL-04,MET1L12,6.T1.12.1,T1 L12 electrical first fix,task,CAL-SITE,5,5,2027-03-01,2027-03-05,electrical,Z2
+PRJ-PAL-04,MPT1L12,6.T1.12.2,T1 L12 plumbing first fix,task,CAL-SITE,4,4,2027-03-01,2027-03-04,plumbing,Z2
+PRJ-PAL-04,MET1L13,6.T1.13.1,T1 L13 electrical first fix,task,CAL-SITE,4,4,2027-03-02,2027-03-05,electrical,Z2
+PRJ-PAL-04,MPT1L13,6.T1.13.2,T1 L13 plumbing first fix,task,CAL-SITE,4,4,2027-03-02,2027-03-05,plumbing,Z2
+PRJ-PAL-04,MET1L14,6.T1.14.1,T1 L14 electrical first fix,task,CAL-SITE,5,5,2027-02-27,2027-03-04,electrical,Z2
+PRJ-PAL-04,MPT1L14,6.T1.14.2,T1 L14 plumbing first fix,task,CAL-SITE,4,4,2027-02-27,2027-03-03,plumbing,Z2
+PRJ-PAL-04,MET1L15,6.T1.15.1,T1 L15 electrical first fix,task,CAL-SITE,5,5,2027-03-09,2027-03-13,electrical,Z2
+PRJ-PAL-04,MPT1L15,6.T1.15.2,T1 L15 plumbing first fix,task,CAL-SITE,6,6,2027-03-09,2027-03-15,plumbing,Z2
+PRJ-PAL-04,MET1L16,6.T1.16.1,T1 L16 electrical first fix,task,CAL-SITE,6,6,2027-03-09,2027-03-15,electrical,Z2
+PRJ-PAL-04,MPT1L16,6.T1.16.2,T1 L16 plumbing first fix,task,CAL-SITE,5,5,2027-03-09,2027-03-13,plumbing,Z2
+PRJ-PAL-04,MHT1Z2,6.T1.2.3,T1 zone 2 HVAC ductwork first fix,task,CAL-SITE,12,12,2027-03-09,2027-03-22,hvac,Z2
+PRJ-PAL-04,GT1Z2M,6.T1.2.4,T1 zone 2 MEP pre-closure inspection,gate,CAL-AUTH,1,1,2027-03-23,2027-03-23,inspection,Z2
+PRJ-PAL-04,CT1Z2,7.T1.2,T1 zone 2 ceiling closure,task,CAL-SITE,9,9,2027-03-24,2027-04-02,drylining,Z2
+PRJ-PAL-04,WT1L01,8.T1.1.1,T1 L01 wet finishes,task,CAL-SITE,8,8,2026-12-24,2027-01-01,finishes,Z1
+PRJ-PAL-04,JT1L01,8.T1.1.2,T1 L01 joinery and fit-out,task,CAL-SITE,5,5,2027-01-02,2027-01-07,finishes,Z1
+PRJ-PAL-04,WT1L02,8.T1.2.1,T1 L02 wet finishes,task,CAL-SITE,7,7,2026-12-24,2026-12-31,finishes,Z1
+PRJ-PAL-04,JT1L02,8.T1.2.2,T1 L02 joinery and fit-out,task,CAL-SITE,7,7,2027-01-01,2027-01-08,finishes,Z1
+PRJ-PAL-04,WT1L03,8.T1.3.1,T1 L03 wet finishes,task,CAL-SITE,7,7,2026-12-24,2026-12-31,finishes,Z1
+PRJ-PAL-04,JT1L03,8.T1.3.2,T1 L03 joinery and fit-out,task,CAL-SITE,6,6,2027-01-01,2027-01-07,finishes,Z1
+PRJ-PAL-04,WT1L04,8.T1.4.1,T1 L04 wet finishes,task,CAL-SITE,8,8,2026-12-24,2027-01-01,finishes,Z1
+PRJ-PAL-04,JT1L04,8.T1.4.2,T1 L04 joinery and fit-out,task,CAL-SITE,5,5,2027-01-02,2027-01-07,finishes,Z1
+PRJ-PAL-04,WT1L05,8.T1.5.1,T1 L05 wet finishes,task,CAL-SITE,9,9,2026-12-24,2027-01-02,finishes,Z1
+PRJ-PAL-04,JT1L05,8.T1.5.2,T1 L05 joinery and fit-out,task,CAL-SITE,5,5,2027-01-04,2027-01-08,finishes,Z1
+PRJ-PAL-04,WT1L06,8.T1.6.1,T1 L06 wet finishes,task,CAL-SITE,8,8,2026-12-24,2027-01-01,finishes,Z1
+PRJ-PAL-04,JT1L06,8.T1.6.2,T1 L06 joinery and fit-out,task,CAL-SITE,7,7,2027-01-02,2027-01-09,finishes,Z1
+PRJ-PAL-04,WT1L07,8.T1.7.1,T1 L07 wet finishes,task,CAL-SITE,8,8,2026-12-24,2027-01-01,finishes,Z1
+PRJ-PAL-04,JT1L07,8.T1.7.2,T1 L07 joinery and fit-out,task,CAL-SITE,6,6,2027-01-02,2027-01-08,finishes,Z1
+PRJ-PAL-04,WT1L08,8.T1.8.1,T1 L08 wet finishes,task,CAL-SITE,9,9,2026-12-24,2027-01-02,finishes,Z1
+PRJ-PAL-04,JT1L08,8.T1.8.2,T1 L08 joinery and fit-out,task,CAL-SITE,6,6,2027-01-04,2027-01-09,finishes,Z1
+PRJ-PAL-04,M2T1Z1,9.T1.1.1,T1 zone 1 MEP second fix,task,CAL-SITE,8,8,2027-01-11,2027-01-19,mep,Z1
+PRJ-PAL-04,MTT1Z1,9.T1.1.2,T1 zone 1 MEP testing,task,CAL-SITE,5,5,2027-01-20,2027-01-25,mep,Z1
+PRJ-PAL-04,WT1L09,8.T1.9.1,T1 L09 wet finishes,task,CAL-SITE,7,7,2027-04-03,2027-04-10,finishes,Z2
+PRJ-PAL-04,JT1L09,8.T1.9.2,T1 L09 joinery and fit-out,task,CAL-SITE,6,6,2027-04-12,2027-04-17,finishes,Z2
+PRJ-PAL-04,WT1L10,8.T1.10.1,T1 L10 wet finishes,task,CAL-SITE,8,8,2027-04-03,2027-04-12,finishes,Z2
+PRJ-PAL-04,JT1L10,8.T1.10.2,T1 L10 joinery and fit-out,task,CAL-SITE,5,5,2027-04-13,2027-04-17,finishes,Z2
+PRJ-PAL-04,WT1L11,8.T1.11.1,T1 L11 wet finishes,task,CAL-SITE,8,8,2027-04-03,2027-04-12,finishes,Z2
+PRJ-PAL-04,JT1L11,8.T1.11.2,T1 L11 joinery and fit-out,task,CAL-SITE,6,6,2027-04-13,2027-04-19,finishes,Z2
+PRJ-PAL-04,WT1L12,8.T1.12.1,T1 L12 wet finishes,task,CAL-SITE,7,7,2027-04-03,2027-04-10,finishes,Z2
+PRJ-PAL-04,JT1L12,8.T1.12.2,T1 L12 joinery and fit-out,task,CAL-SITE,7,7,2027-04-12,2027-04-19,finishes,Z2
+PRJ-PAL-04,WT1L13,8.T1.13.1,T1 L13 wet finishes,task,CAL-SITE,7,7,2027-04-03,2027-04-10,finishes,Z2
+PRJ-PAL-04,JT1L13,8.T1.13.2,T1 L13 joinery and fit-out,task,CAL-SITE,6,6,2027-04-12,2027-04-17,finishes,Z2
+PRJ-PAL-04,WT1L14,8.T1.14.1,T1 L14 wet finishes,task,CAL-SITE,7,7,2027-04-03,2027-04-10,finishes,Z2
+PRJ-PAL-04,JT1L14,8.T1.14.2,T1 L14 joinery and fit-out,task,CAL-SITE,6,6,2027-04-12,2027-04-17,finishes,Z2
+PRJ-PAL-04,WT1L15,8.T1.15.1,T1 L15 wet finishes,task,CAL-SITE,8,8,2027-04-03,2027-04-12,finishes,Z2
+PRJ-PAL-04,JT1L15,8.T1.15.2,T1 L15 joinery and fit-out,task,CAL-SITE,6,6,2027-04-13,2027-04-19,finishes,Z2
+PRJ-PAL-04,WT1L16,8.T1.16.1,T1 L16 wet finishes,task,CAL-SITE,9,9,2027-04-03,2027-04-13,finishes,Z2
+PRJ-PAL-04,JT1L16,8.T1.16.2,T1 L16 joinery and fit-out,task,CAL-SITE,5,5,2027-04-14,2027-04-19,finishes,Z2
+PRJ-PAL-04,M2T1Z2,9.T1.2.1,T1 zone 2 MEP second fix,task,CAL-SITE,8,8,2027-04-20,2027-04-28,mep,Z2
+PRJ-PAL-04,MTT1Z2,9.T1.2.2,T1 zone 2 MEP testing,task,CAL-SITE,6,6,2027-04-29,2027-05-05,mep,Z2
+PRJ-PAL-04,RT1WP,10.T1.1,T1 roof waterproofing,task,CAL-SITE,7,7,2027-03-03,2027-03-10,roofing,ROOF
+PRJ-PAL-04,RT1PL,10.T1.2,T1 roof chiller lift and setting,task,CAL-SITE,3,3,2027-03-11,2027-03-13,hvac,ROOF
+PRJ-PAL-04,RT1PC,10.T1.3,T1 roof plant connections,task,CAL-SITE,9,9,2027-03-15,2027-03-24,hvac,ROOF
+PRJ-PAL-04,ET1SV,11.T1.0,T1 lift shaft survey,task,CAL-SITE,2,2,2027-03-01,2027-03-02,elevator,CORE
+PRJ-PAL-04,ET1I1,11.T1.1.1,T1 lift 1 installation,task,CAL-SITE,23,23,2027-03-03,2027-03-29,elevator,CORE
+PRJ-PAL-04,ET1T1,11.T1.1.2,T1 lift 1 testing and commissioning,task,CAL-SITE,6,6,2027-03-30,2027-04-05,elevator,CORE
+PRJ-PAL-04,ET1I2,11.T1.2.1,T1 lift 2 installation,task,CAL-SITE,23,23,2027-03-03,2027-03-29,elevator,CORE
+PRJ-PAL-04,ET1T2,11.T1.2.2,T1 lift 2 testing and commissioning,task,CAL-SITE,6,6,2027-03-30,2027-04-05,elevator,CORE
+PRJ-PAL-04,GT1EL,11.T1.9,T1 lift safety inspection,gate,CAL-AUTH,1,1,2027-04-06,2027-04-06,inspection,CORE
+PRJ-PAL-04,K0100,12.1,Utility power connection energisation,task,CAL-SITE,4,4,2027-01-26,2027-01-29,electrical,SITE
+PRJ-PAL-04,K0110,12.2,"HVAC testing, adjusting and balancing",task,CAL-SITE,11,11,2027-05-06,2027-05-18,commissioning,SITE
+PRJ-PAL-04,K0120,12.3,Fire alarm and life safety system testing,task,CAL-SITE,9,9,2027-05-19,2027-05-28,commissioning,SITE
+PRJ-PAL-04,K0130,12.4,Building management system integration,task,CAL-SITE,8,8,2027-05-19,2027-05-27,commissioning,SITE
+PRJ-PAL-04,G0140,12.5,Authority fire and life safety inspection,gate,CAL-AUTH,2,2,2027-05-31,2027-06-01,inspection,SITE
+PRJ-PAL-04,K0150,12.6,Snagging and de-snagging,task,CAL-SITE,11,11,2027-06-03,2027-06-15,finishes,SITE
+PRJ-PAL-04,G0155,12.7,Pre-handover site safety audit,gate,CAL-SITE,1,1,2027-06-16,2027-06-16,safety,SITE
+PRJ-PAL-04,K0160,12.8,Handover documentation and keys,task,CAL-SITE,5,5,2027-06-17,2027-06-22,management,SITE
+PRJ-PAL-04,A9999,13.0,Practical completion and handover,milestone,CAL-SITE,0,0,2027-06-23,2027-06-23,management,SITE
+PRJ-PAL-04,G0015,1.15,Tower crane erection safety inspection,gate,CAL-AUTH,1,1,2026-03-16,2026-03-16,safety,SITE
