@@ -1,9 +1,15 @@
 export type Role = "director" | "planner" | "viewer";
 
+// Tokens for the demo role switcher come from VITE_*_TOKEN at build time. The local-dev values match the
+// backend's COPILOT_ALLOW_DEMO_TOKENS fallback and are used only by the dev server or when VITE_ALLOW_DEMO_TOKENS=true.
+const env = import.meta.env;
+const allowDemo = env.DEV || env.VITE_ALLOW_DEMO_TOKENS === "true";
+const configured = (value: string | undefined, role: Role): string => value || (allowDemo ? `local-dev-${role}-token` : "");
+
 export const DEMO_TOKENS: Record<Role, string> = {
-  director: "demo-director-token",
-  planner: "demo-planner-token",
-  viewer: "demo-viewer-token",
+  director: configured(env.VITE_DIRECTOR_TOKEN, "director"),
+  planner: configured(env.VITE_PLANNER_TOKEN, "planner"),
+  viewer: configured(env.VITE_VIEWER_TOKEN, "viewer"),
 };
 
 export class ApiError extends Error {

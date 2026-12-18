@@ -18,12 +18,13 @@ from pmcopilot.settings import REPO_ROOT, get_settings
 
 HELD_OUT = {"PRJ-TWN-05"}
 
+# (principal id, display name, role, projects, token name); tokens come from settings.principal_token
 DEMO_PRINCIPALS = [
-    ("dir-demo", "Demo project director", "director", ["*"], "demo-director-token"),
-    ("plan-demo", "Demo planner", "planner", ["*"], "demo-planner-token"),
-    ("view-demo", "Demo viewer", "viewer", ["*"], "demo-viewer-token"),
-    ("conn-demo", "Copilot Studio connector (demo)", "connector", ["PRJ-HAR-01"], "demo-connector-token"),
-    ("plan-oasis", "Planner, Oasis project only", "planner", ["PRJ-OAS-02"], "demo-oasis-planner-token"),
+    ("dir-demo", "Demo project director", "director", ["*"], "director"),
+    ("plan-demo", "Demo planner", "planner", ["*"], "planner"),
+    ("view-demo", "Demo viewer", "viewer", ["*"], "viewer"),
+    ("conn-demo", "Copilot Studio connector (demo)", "connector", ["PRJ-HAR-01"], "connector"),
+    ("plan-oasis", "Planner, Oasis project only", "planner", ["PRJ-OAS-02"], "oasis_planner"),
 ]
 
 
@@ -41,10 +42,18 @@ def migrate(url: str | None = None) -> None:
 def seed(data_dir: Path, include_held_out: bool = False) -> list[dict[str, object]]:
     from pmcopilot.service import Actor, import_batch, token_hash
 
+    settings = get_settings()
     with session_scope() as s:
-        for pid, name, role, projects, token in DEMO_PRINCIPALS:
-            if s.get(Principal, pid) is None:
+        for pid, name, role, projects, token_name in DEMO_PRINCIPALS:
+            token = settings.principal_token(token_name)
+            if token is None:
+                print(f"skipping principal {pid}: set COPILOT_{token_name.upper()}_TOKEN or COPILOT_ALLOW_DEMO_TOKENS=true", file=sys.stderr)
+                continue
+            existing = s.get(Principal, pid)
+            if existing is None:
                 s.add(Principal(principal_id=pid, display_name=name, role=role, projects=projects, token_sha256=token_hash(token), is_demo=True))
+            else:
+                existing.token_sha256 = token_hash(token)
     system = Actor("dir-demo", "Seed", "director", ("*",), True)
     out = []
     for folder in sorted(p for p in data_dir.iterdir() if p.is_dir()):

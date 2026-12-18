@@ -27,6 +27,13 @@ services:
       APP_MODE: offline
       LIVE_CALLS_ENABLED: "false"
       COPILOT_IGNORE_DOTENV: "1"
+      # local demo stack: fall back to local-dev tokens unless real ones are set in the shell or .env
+      COPILOT_ALLOW_DEMO_TOKENS: ${COPILOT_ALLOW_DEMO_TOKENS:-true}
+      COPILOT_DIRECTOR_TOKEN: ${COPILOT_DIRECTOR_TOKEN:-}
+      COPILOT_PLANNER_TOKEN: ${COPILOT_PLANNER_TOKEN:-}
+      COPILOT_VIEWER_TOKEN: ${COPILOT_VIEWER_TOKEN:-}
+      COPILOT_CONNECTOR_TOKEN: ${COPILOT_CONNECTOR_TOKEN:-}
+      COPILOT_OASIS_PLANNER_TOKEN: ${COPILOT_OASIS_PLANNER_TOKEN:-}
       CORS_ORIGINS: http://127.0.0.1:3102,http://localhost:3102
     depends_on:
       db:
@@ -42,6 +49,11 @@ services:
     build:
       context: .
       dockerfile: docker/web.Dockerfile
+      args:
+        VITE_ALLOW_DEMO_TOKENS: ${COPILOT_ALLOW_DEMO_TOKENS:-true}
+        VITE_DIRECTOR_TOKEN: ${COPILOT_DIRECTOR_TOKEN:-}
+        VITE_PLANNER_TOKEN: ${COPILOT_PLANNER_TOKEN:-}
+        VITE_VIEWER_TOKEN: ${COPILOT_VIEWER_TOKEN:-}
     depends_on: [api]
     ports:
       - "127.0.0.1:3102:80"
