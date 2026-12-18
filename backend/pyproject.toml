@@ -1,7 +1,7 @@
 [project]
 name = "pm-copilot"
 version = "0.1.0"
-description = "Construction project recovery planning: schedule diagnosis, constrained recovery optimisation and reviewed scenarios"
+description = "Construction project management copilot: schedule diagnosis, constrained recovery optimisation and reviewed scenarios"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "fastapi>=0.115",

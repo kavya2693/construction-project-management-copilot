@@ -54,7 +54,7 @@ async def lifespan(app: FastAPI):  # type: ignore[no-untyped-def]
     yield
 
 
-app = FastAPI(title="Project Recovery Copilot API", version="1.0.0", lifespan=lifespan, docs_url="/api/docs", openapi_url="/api/openapi.json")
+app = FastAPI(title="Project Management Copilot API", version="1.0.0", lifespan=lifespan, docs_url="/api/docs", openapi_url="/api/openapi.json")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[o.strip() for o in get_settings().cors_origins.split(",") if o.strip()],

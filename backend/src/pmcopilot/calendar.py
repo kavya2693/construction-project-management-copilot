@@ -14,7 +14,6 @@ Convention (applies everywhere):
 from __future__ import annotations
 
 import bisect
-from collections.abc import Iterable
 from dataclasses import dataclass, field
 from datetime import date, timedelta
 
@@ -58,9 +57,6 @@ class WorkCalendar:
     def _ensure(self, index: int) -> None:
         while index >= self._horizon - 1 or len(self._working) < 2:
             self._extend(self._horizon * 2)
-
-    def to_index(self, d: date) -> int:
-        return (d - self.origin).days
 
     def to_date(self, index: int) -> date:
         return self.origin + timedelta(days=index)
@@ -136,8 +132,3 @@ def parse_weekdays(text: str) -> frozenset[int]:
             raise ValueError(f"unknown weekday '{part}'")
         out.add(names[key])
     return frozenset(out)
-
-
-def weekday_text(days: Iterable[int]) -> str:
-    names = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
-    return ",".join(names[d] for d in sorted(days))

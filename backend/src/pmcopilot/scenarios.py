@@ -6,7 +6,6 @@ import hashlib
 import json
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
-from datetime import timedelta
 from typing import Any
 
 from pmcopilot.cpm import ScheduleError, run_cpm
@@ -380,7 +379,3 @@ def lever_analysis(data: ProjectData, req: ScenarioRequest, budget: int, unchang
     with ThreadPoolExecutor(max_workers=len(LEVERS)) as pool:
         results = list(pool.map(lambda kv: one(*kv), LEVERS.items()))
     return [r for r in results if r is not None]
-
-
-def date_of(data: ProjectData, index: int) -> str:
-    return (data.project.baseline_start + timedelta(days=index)).isoformat()

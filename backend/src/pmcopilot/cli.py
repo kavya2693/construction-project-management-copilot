@@ -105,7 +105,7 @@ def templates(out_dir: Path) -> None:
 
 
 def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(prog="recovery")
+    ap = argparse.ArgumentParser(prog="pmcopilot")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("migrate")
     sp = sub.add_parser("seed")

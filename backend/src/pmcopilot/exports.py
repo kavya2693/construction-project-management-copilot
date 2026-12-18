@@ -43,7 +43,7 @@ def pdf_summary(overview: dict[str, Any], scenarios: list[dict[str, Any]], run: 
         topMargin=16 * mm,
         bottomMargin=16 * mm,
         title=f"Recovery summary - {overview['name']}",
-        author="Project Recovery Copilot",
+        author="Project Management Copilot",
     )
     st = getSampleStyleSheet()
     small = ParagraphStyle("small", parent=st["BodyText"], fontSize=8, leading=10, textColor=colors.HexColor("#444444"))

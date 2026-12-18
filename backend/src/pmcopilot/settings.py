@@ -20,7 +20,7 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=str(REPO_ROOT / ".env"), env_file_encoding="utf-8", extra="ignore")
 
     app_mode: Literal["offline", "mock", "live"] = "offline"
-    llm_provider: Literal["openai", "azure_openai"] = "openai"
+    llm_provider: Literal["openai"] = "openai"
     openai_model: str = "gpt-5.4-mini"
     openai_api_key: SecretStr = SecretStr("")
     live_calls_enabled: bool = False
@@ -30,11 +30,6 @@ class Settings(BaseSettings):
     llm_max_input_tokens: int = Field(12000, ge=500, le=200000)
     llm_max_output_tokens: int = Field(2000, ge=100, le=32000)
     llm_timeout_seconds: int = Field(45, ge=5, le=300)
-
-    azure_openai_endpoint: str = ""
-    azure_openai_api_version: str = ""
-    azure_openai_deployment: str = ""
-    azure_openai_api_key: SecretStr = SecretStr("")
 
     database_url: str = "postgresql+psycopg://copilot:copilot@127.0.0.1:5434/copilot"
     ledger_path: Path = REPO_ROOT / "var" / "ledger" / "llm_cost_ledger.sqlite3"
@@ -79,10 +74,8 @@ class Settings(BaseSettings):
             reasons.append("APP_MODE is not 'live'")
         if not self.live_calls_enabled:
             reasons.append("LIVE_CALLS_ENABLED is false")
-        if self.llm_provider == "openai" and not self.openai_api_key.get_secret_value():
+        if not self.openai_api_key.get_secret_value():
             reasons.append("OPENAI_API_KEY is not configured")
-        if self.llm_provider == "azure_openai":
-            reasons.append("Azure OpenAI is a placeholder configuration and is not enabled")
         return (not reasons, reasons)
 
     def public_view(self) -> dict[str, object]:

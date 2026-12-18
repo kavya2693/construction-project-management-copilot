@@ -276,14 +276,3 @@ def to_responses_input(messages: list[dict[str, Any]]) -> list[dict[str, Any]]:
                 content = " ".join(str(c.get("text", "")) if isinstance(c, dict) else str(c) for c in content)
             items.append({"role": "developer" if role == "system" else role, "content": str(content or "")})
     return items
-
-
-def azure_provider_config(settings: Settings) -> dict[str, str]:
-    """Placeholders only. No Azure client is constructed by this application."""
-    return {
-        "provider": "azure_openai",
-        "endpoint": settings.azure_openai_endpoint or "<https://your-resource.openai.azure.com>",
-        "api_version": settings.azure_openai_api_version or "<api-version>",
-        "deployment": settings.azure_openai_deployment or "<deployment-name>",
-        "status": "designed, not enabled: requires tenant, deployment and separate authorisation",
-    }
